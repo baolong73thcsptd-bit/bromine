@@ -1,0 +1,2382 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brom (Br - 35) — Khám Phá Nguyên Tố Halogen Lỏng Đỏ Nâu & Phổ Khối ⁷⁹Br:⁸¹Br</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        br35: {
+                            crimson: '#b91c1c',
+                            orange: '#ea580c',
+                            amber: '#f59e0b',
+                            cyan: '#06b6d4',
+                        }
+                    },
+                    boxShadow: {
+                        'br-crimson': '0 0 28px rgba(185, 28, 28, 0.42), 0 0 56px rgba(234, 88, 12, 0.25)',
+                        'br-cyan': '0 0 28px rgba(6, 182, 212, 0.34), 0 0 56px rgba(245, 158, 11, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nền lưới khoa học 44px x 44px chuẩn Scientific Glassmorphism trên slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image: linear-gradient(to right, rgba(234, 88, 12, 0.11) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(6, 182, 212, 0.10) 1px, transparent 1px);
+            background-size: 44px 44px;
+        }
+
+        /* Thẻ kính mờ bán trong suốt */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.64);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .glass-card-xl {
+            background: rgba(15, 23, 42, 0.80);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+        }
+
+        /* Huy hiệu Br-35 gradient đỏ nâu brom -> cam cháy -> hổ phách */
+        .br-badge-grad {
+            background: linear-gradient(135deg, #b91c1c, #ea580c, #f59e0b);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-orange-500/30 selection:text-orange-200 overflow-x-hidden">
+
+    <!-- Các vầng sáng nền đặc trưng của hơi Brom đỏ nâu, hổ phách và xanh ngọc cyan -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-red-700/18 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-orange-600/14 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-cyan-500/12 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN (#top) -->
+    <nav id="top" class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/85 border-b border-orange-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Huy hiệu Br-35 · BROMINE -->
+                <a href="#top" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="br-badge-grad px-3 h-9 rounded-xl flex items-center justify-center text-white font-mono font-extrabold text-xs sm:text-sm tracking-tight shadow-br-crimson group-hover:scale-105 transition-transform">
+                        Br-35 · BROMINE
+                    </span>
+                    <div class="hidden sm:flex flex-col">
+                        <span class="font-bold tracking-wider text-white text-sm leading-none">
+                            BROM (Br - 35)
+                        </span>
+                        <span class="text-[10px] font-mono text-amber-300 tracking-widest mt-0.5">
+                            Chu kỳ 4 · Nhóm 17 · Halogen lỏng đỏ nâu 4p⁵
+                        </span>
+                    </div>
+                </a>
+
+                <!-- 6 liên kết điều hướng cuộn mượt -->
+                <div class="hidden lg:flex items-center space-x-5 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-orange-300 transition-colors">Tổng quan</a>
+                    <a href="#atom" class="hover:text-amber-300 transition-colors">Mô hình nguyên tử</a>
+                    <a href="#history" class="hover:text-cyan-300 transition-colors">Lịch sử &amp; Phổ Br</a>
+                    <a href="#lab" class="hover:text-orange-300 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-amber-300 transition-colors">Ứng dụng</a>
+                    <a href="#quiz" class="hover:text-cyan-300 transition-colors">Trắc nghiệm</a>
+                </div>
+
+                <!-- Huy hiệu trạng thái nhanh -->
+                <div class="flex items-center">
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-400/40 text-cyan-200 hover:bg-cyan-500/25 hover:shadow-br-cyan transition-all flex items-center gap-1.5 text-xs sm:text-sm font-mono font-bold">
+                        <span class="w-2 h-2 rounded-full bg-orange-400 animate-pulse"></span>
+                        <span>Z = 35 · ⁷⁹Br:⁸¹Br ≈ 1:1 · Lỏng (25 °C)</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO & TỔNG QUAN (#overview) -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Cột trái: Huy hiệu, H1, tổng quan & dải 6 chỉ số -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-orange-500/40 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
+                        <span class="text-orange-200">Chu kỳ 4 · Nhóm 17 (Halogen) · Phi kim lỏng duy nhất ở 25 °C</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-cyan-300">Brōmos (Mùi hắc) • Balard 1826</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        <span>Brom (Br - 35)</span>
+                        <span class="block text-xl sm:text-2xl lg:text-3xl font-bold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-red-400 via-orange-300 to-cyan-300">
+                            Nguyên tố phi kim lỏng đỏ nâu duy nhất &amp; dấu vân tay đồng vị ⁷⁹Br:⁸¹Br
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300/95 text-base sm:text-lg max-w-3xl leading-relaxed">
+                        <strong class="text-white">Brom (Br, Z = 35)</strong> là nguyên tố thuộc <span class="font-mono text-orange-300">Nhóm 17 (Halogen)</span> với khối lượng nguyên tử <span class="font-mono text-amber-300">79,904 u</span> và cấu hình electron <span class="font-mono text-cyan-300">[Ar] 3d¹⁰ 4s² 4p⁵</span>. Ở nhiệt độ phòng, Brom là <strong class="text-red-300">phi kim duy nhất tồn tại ở trạng thái lỏng</strong>: một chất lỏng nặng màu <strong class="text-orange-300">đỏ nâu sẫm</strong>, dễ bay hơi tạo khí màu cam nâu mùi hắc nồng (tên gọi bắt nguồn từ tiếng Hy Lạp <em class="text-cyan-300">brōmos</em> — mùi hôi/hắc). Nhờ hai đồng vị bền có tỷ lệ gần như bằng nhau (<strong class="text-amber-300">⁷⁹Br: 50,69%</strong> và <strong class="text-cyan-300">⁸¹Br: 49,31%</strong>), hợp chất chứa Brom luôn tạo cặp pic đồng vị <span class="font-mono text-white">M và M+2 tỷ lệ 1:1</span> kinh điển trong phổ khối lượng.
+                    </p>
+
+                    <!-- Nút điều hướng nhanh -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#atom" class="px-6 py-3.5 rounded-xl br-badge-grad text-white font-bold text-sm sm:text-base shadow-br-crimson hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
+                            </svg>
+                            <span>Mô Hình Nguyên Tử ⁷⁹Br / ⁸¹Br</span>
+                        </a>
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl glass-card border border-cyan-400/45 hover:border-cyan-400 text-cyan-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/>
+                            </svg>
+                            <span>Thí Nghiệm Nước Brom &amp; Pha Lỏng–Hơi</span>
+                        </a>
+                    </div>
+
+                    <!-- Dải 6 chỉ số nổi bật -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-4">
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-red-500/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Số hiệu &amp; Khối lượng</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-red-300 mt-1.5">Z = 35 · 79,904 u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Chu kỳ 4 · Nhóm 17</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-amber-400/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình electron</div>
+                            <div class="text-[11px] font-mono font-extrabold text-amber-300 mt-1.5">[Ar] 3d¹⁰ 4s² 4p⁵</div>
+                            <div class="text-[10px] text-cyan-300 mt-0.5">4 lớp: 2, 8, 18, 7</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-cyan-400/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Điểm nóng chảy</div>
+                            <div class="text-xs font-mono font-extrabold text-cyan-300 mt-1.5">-7,2 °C (265,9 K)</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Tinh thể trực thoi Br₂</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-orange-400/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Điểm sôi</div>
+                            <div class="text-xs font-mono font-extrabold text-orange-300 mt-1.5">58,8 °C (332,0 K)</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Bốc khói mạnh ở 25 °C</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-red-400/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng</div>
+                            <div class="text-[11px] font-mono font-extrabold text-red-300 mt-1.5">3,1028 g/cm³</div>
+                            <div class="text-[10px] text-amber-200/80 mt-0.5">Tại 25 °C (nặng gấp 3× nước)</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800/80 hover:border-amber-400/50 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Độ âm điện &amp; Đồng vị</div>
+                            <div class="text-[11px] font-mono font-extrabold text-amber-300 mt-1.5">χ = 2,96 (Pauling)</div>
+                            <div class="text-[10px] text-cyan-200/80 mt-0.5">⁷⁹Br (50,69%) · ⁸¹Br (49,31%)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ô nguyên tố tuần hoàn tương tác Br - 35 (Chế độ A & Chế độ B) -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="br35PeriodicTile" role="button" tabindex="0"
+                        title="Nhấp để chuyển đổi giữa Chế độ A: Halogen lỏng đỏ nâu & Nhóm 17 và Chế độ B: Đồng vị ⁷⁹Br/⁸¹Br & Phổ khối M / M+2 (1:1)"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-orange-500/70 shadow-br-crimson transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Ô nguyên tố · Br - 35</div>
+                                <span id="tileZ35" class="font-mono text-4xl font-extrabold text-orange-400 transition-colors">35</span>
+                            </div>
+                            <div class="text-right">
+                                <span id="tileBadge35" class="inline-block px-2.5 py-0.5 rounded-full bg-orange-500/20 text-orange-200 font-mono text-[10px] border border-orange-400/45 transition-all">
+                                    Halogen lỏng đỏ nâu &amp; Nhóm 17
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">79,904 • 2, 8, 18, 7</div>
+                            </div>
+                        </div>
+
+                        <div class="my-5 text-center">
+                            <div id="tileSymbol35" class="text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-orange-200 to-red-400 drop-shadow-[0_0_22px_rgba(234,88,12,0.7)] transition-all duration-500">
+                                Br
+                            </div>
+                            <div class="text-xl font-bold tracking-widest text-white uppercase mt-1.5">
+                                Brom (Bromine)
+                            </div>
+                            <div id="tileSub35" class="text-xs font-mono text-amber-300 mt-1">
+                                79,904 u • [Ar] 3d¹⁰ 4s² 4p⁵ • Lỏng (25 °C)
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 space-y-1.5 text-[11px] font-mono">
+                            <div class="flex justify-between">
+                                <span id="tileKey1Label" class="text-slate-400">Khoảng lỏng (1 atm):</span>
+                                <span id="tileKey1Val" class="text-amber-300 font-bold">-7,2 °C → 58,8 °C</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span id="tileKey2Label" class="text-slate-400">Họ Halogen (Nhóm 17):</span>
+                                <span id="tileKey2Val" class="text-cyan-300 font-bold">F – Cl – Br – I – At</span>
+                            </div>
+                            <div id="tileSummary35" class="text-slate-300 font-sans pt-1 border-t border-slate-800/70">
+                                Phi kim duy nhất ở thể lỏng ở điều kiện tiêu chuẩn; tính oxi hóa mạnh hơn I₂ nhưng yếu hơn Cl₂.
+                            </div>
+                        </div>
+
+                        <div class="mt-3 flex items-center justify-between gap-2">
+                            <button type="button" id="toggleBr35TileBtn"
+                                class="w-full py-2 px-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-200 font-mono text-[11px] font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer">
+                                <svg class="w-3.5 h-3.5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                                </svg>
+                                <span id="toggleBr35TileLabel">Chế độ B: Đồng vị ⁷⁹Br/⁸¹Br &amp; Phổ khối 1:1</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- 3. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ⁷⁹Br / ⁸¹Br TƯƠNG TÁC (#atom) -->
+        <section id="atom" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full br-badge-grad shadow-br-crimson"></span>
+                        Mô Hình Nguyên Tử &amp; Hạt Nhân ⁷⁹Br / ⁸¹Br Tương Tác
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân đồng vị <span id="atomDescIsoText" class="text-orange-300 font-mono">⁷⁹Br (50,69% — 35 proton + 44 neutron)</span> dao động tại tâm, bao quanh bởi <span class="text-cyan-300 font-mono">35 electron</span> trên 4 lớp vỏ (<span class="font-mono text-white">K: 2, L: 8, M: 18, N: 7</span>) làm nổi bật 7 electron hóa trị <span class="font-mono text-amber-300">4s² 4p⁵</span> dễ nhận 1 e⁻ tạo ion <span class="font-mono text-cyan-300">Br⁻ [Kr]</span>.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass-card px-3.5 py-2 rounded-xl border border-slate-800/80">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-red-400 inline-block"></span> Proton (35)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (<span id="legendNeutronCount">44</span>)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block shadow-[0_0_8px_#f59e0b]"></span> Hóa trị N: 4s² 4p⁵ (7 e⁻)</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass-card border border-slate-800/80 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử Br-79 / Br-81 -->
+                <div class="lg:col-span-7 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[440px] sm:min-h-[520px]" id="br35-atom-wrapper">
+                    <canvas id="br35AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5 max-w-[94%]">
+                        <div class="text-slate-300">HẠT NHÂN: <span id="br35NucleusHud" class="text-orange-300">⁷⁹Br (35p + 44n) • Độ phổ biến 50,69%</span></div>
+                        <div id="br35PulseHud" class="text-amber-300">CẤU HÌNH: [Ar] 3d¹⁰ 4s² 4p⁵ • SẴN SÀNG QUANG PHÂN LY Br₂ (hν → 2 Br•)</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & kiểm tra 4 lớp vỏ (K → N) -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-4 bg-slate-900/85 p-5 rounded-2xl border border-slate-800/80">
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
+                            <h3 class="font-bold text-white text-base sm:text-lg flex items-center gap-2">
+                                <svg class="w-4 h-4 text-orange-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+                                </svg>
+                                <span>Điều Khiển Nguyên Tử Br</span>
+                            </h3>
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <button type="button" id="br35PhotoPulseBtn"
+                                    class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/45 text-amber-200 font-mono text-[11px] font-bold hover:bg-amber-500/30 transition-all flex items-center gap-1 cursor-pointer">
+                                    <svg class="w-3.5 h-3.5 text-orange-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                    </svg>
+                                    <span>Quang phân ly Br₂ (hν → 2 Br•)</span>
+                                </button>
+                                <button type="button" id="br35PlayPauseBtn"
+                                    class="px-3 py-1.5 rounded-xl bg-red-500/20 border border-red-400/40 text-red-200 font-mono text-xs font-bold hover:bg-red-500/30 transition-all cursor-pointer">
+                                    Tạm dừng
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chuyển đổi đồng vị hạt nhân ⁷⁹Br / ⁸¹Br -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Đồng vị hạt nhân tự nhiên</div>
+                                <div class="text-[11px] text-slate-400">⁷⁹Br (50,69% • 44n) hoặc ⁸¹Br (49,31% • 46n)</div>
+                            </div>
+                            <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800 gap-1 font-mono text-xs">
+                                <button type="button" id="btnIso79"
+                                    class="px-2.5 py-1 rounded-md bg-orange-500 text-white font-bold transition-all cursor-pointer">
+                                    ⁷⁹Br (44n)
+                                </button>
+                                <button type="button" id="btnIso81"
+                                    class="px-2.5 py-1 rounded-md text-cyan-300 hover:text-white font-bold transition-all cursor-pointer">
+                                    ⁸¹Br (46n)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quỹ đạo -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <label for="br35SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay quỹ đạo electron</label>
+                                <span id="br35SpeedValue" class="font-mono text-amber-300 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="br35SpeedSlider" min="0.2" max="2.5" step="0.1" value="1"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-orange-500">
+                        </div>
+
+                        <!-- Chuyển đổi phép chiếu 2D / 3D -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Phép chiếu quỹ đạo 2D / 3D</div>
+                                <div class="text-[11px] text-slate-400">Quỹ đạo elip nghiêng 3D hoặc đồng tâm 2D</div>
+                            </div>
+                            <button type="button" id="toggleBr353DBtn"
+                                class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold hover:bg-cyan-500/30 transition-all cursor-pointer">
+                                Chế độ: 3D
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo & nhấn mạnh lớp hóa trị 4s² 4p⁵ -->
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                                <span class="text-xs font-semibold text-white">4 quỹ đạo</span>
+                                <button type="button" id="toggleBr35OrbitsBtn" aria-pressed="true"
+                                    class="relative inline-flex h-5 w-10 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-orange-500 transition-colors duration-200">
+                                    <span id="toggleBr35OrbitsKnob" class="pointer-events-none inline-block h-4 w-4 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                                </button>
+                            </div>
+                            <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                                <span class="text-xs font-semibold text-white">Vỏ 4s²4p⁵</span>
+                                <button type="button" id="toggleBr35ValenceBtn"
+                                    class="px-2.5 py-0.5 rounded-lg bg-amber-500/20 border border-amber-400/40 text-amber-200 font-mono text-[11px] font-bold hover:bg-amber-500/30 transition-all cursor-pointer">
+                                    Bật (7e⁻)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bảng kiểm tra 4 lớp vỏ tương tác (K, L, M, N) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Kiểm tra lớp vỏ (nhấp K → N)</span>
+                            <span class="text-amber-300 font-bold">Tổng: 35 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2 text-center font-mono">
+                            <button type="button" data-br-shell="K"
+                                class="br-shell-item p-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-orange-400/60 transition-all cursor-pointer">
+                                <div class="text-[10px] text-slate-400">Lớp K (n=1)</div>
+                                <div class="text-sm font-bold text-white mt-0.5">2 e⁻</div>
+                                <div class="text-[9px] text-slate-400">1s²</div>
+                            </button>
+                            <button type="button" data-br-shell="L"
+                                class="br-shell-item p-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-orange-400/60 transition-all cursor-pointer">
+                                <div class="text-[10px] text-slate-400">Lớp L (n=2)</div>
+                                <div class="text-sm font-bold text-white mt-0.5">8 e⁻</div>
+                                <div class="text-[9px] text-slate-400">2s² 2p⁶</div>
+                            </button>
+                            <button type="button" data-br-shell="M"
+                                class="br-shell-item p-2 rounded-xl bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer">
+                                <div class="text-[10px] text-cyan-300">Lớp M (n=3)</div>
+                                <div class="text-sm font-bold text-cyan-200 mt-0.5">18 e⁻</div>
+                                <div class="text-[9px] text-cyan-300">3s²3p⁶3d¹⁰</div>
+                            </button>
+                            <button type="button" data-br-shell="N"
+                                class="br-shell-item p-2 rounded-xl bg-orange-950/85 border-2 border-orange-400 transition-all cursor-pointer">
+                                <div class="text-[10px] text-amber-300">Lớp N (n=4)</div>
+                                <div class="text-sm font-bold text-orange-200 mt-0.5">7 e⁻</div>
+                                <div class="text-[9px] text-amber-300">4s² 4p⁵</div>
+                            </button>
+                        </div>
+                        <div id="br35ShellDetail" class="text-xs text-slate-300 font-sans bg-slate-900/75 p-3 rounded-xl border border-slate-800/80 leading-relaxed">
+                            <strong class="text-amber-300 font-mono">Lớp N (n=4 • 7 e⁻ — 4s² 4p⁵):</strong> Thiếu đúng 1 electron để đạt cấu hình khí hiếm bền vững <span class="font-mono text-cyan-300">[Kr] (36 e⁻)</span>. Brom dễ dàng nhận 1 e⁻ tạo ion bromua <span class="font-mono text-orange-300">Br⁻</span>, góp chung 1 cặp electron tạo phân tử <span class="font-mono text-amber-300">Br₂</span> hoặc oxi hóa lên <span class="font-mono text-white">+1, +3, +5, +7</span>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. LỊCH SỬ KHÁM PHÁ & PHỔ HẤP THỤ / PHỔ KHỐI ⁷⁹Br:⁸¹Br (#history) -->
+        <section id="history" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Cột trái: Lịch sử phát hiện độc lập của Carl Jacob Löwig (1825) & Antoine Jérôme Balard (1826) -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800/80 hover:border-orange-500/45 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-red-600/20 border border-red-400/35 flex items-center justify-center text-orange-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Khám Phá Độc Lập Năm 1825–1826</h2>
+                                <p class="text-xs font-mono text-slate-400">Carl Jacob Löwig (1825) &amp; Antoine Jérôme Balard (1826)</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Năm <strong class="text-amber-300">1825</strong>, sinh viên hóa học người Đức <strong class="text-white">Carl Jacob Löwig</strong> phân lập được một chất lỏng màu đỏ nâu từ nước suối khoáng giàu muối ở quê nhà <span class="font-mono text-cyan-300">Bad Kreuznach</span> bằng cách sục khí clo rồi chiết bằng ete. Tuy nhiên, khi ông đang hoàn tất phân tích chi tiết thì nhà hóa học trẻ người Pháp <strong class="text-orange-300">Antoine Jérôme Balard</strong> công bố phát hiện tương tự vào năm <strong class="text-white">1826</strong> từ nước cái cô đặc của đầm muối <span class="font-mono text-cyan-300">Montpellier</span>.
+                            </p>
+                            <p>
+                                Ban đầu Balard định đặt tên nguyên tố mới là <em class="text-slate-200">Muride</em> (từ tiếng Latin <em>muria</em> — nước muối), nhưng Viện Hàn lâm Khoa học Pháp đã thông qua tên gọi <strong class="text-orange-300">Bromine (Brom)</strong> bắt nguồn từ tiếng Hy Lạp <em class="text-amber-300">brōmos (βρῶμος)</em> nghĩa là <strong class="text-white">“mùi hôi / mùi hắc nồng”</strong> để mô tả hơi đỏ nâu cay nồng đặc trưng của chất lỏng này.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-red-950/35 border border-orange-400/25 text-xs text-orange-200 flex items-center gap-2.5">
+                        <svg class="w-4 h-4 text-amber-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        <span><strong>Cột mốc bảng tuần hoàn:</strong> Cùng với Clo (Cl) và Iot (I), Brom (Br) tạo thành <strong class="text-amber-300">bộ ba Döbereiner (1829)</strong> kinh điển với khối lượng nguyên tử <span class="font-mono text-cyan-300">79,904 u</span> xấp xỉ trung bình cộng của Cl (35,45) và I (126,90).</span>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Đặc tính vật lý, hóa học & an toàn của Brom -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800/80 hover:border-amber-400/45 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center text-amber-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Tính Chất Vật Lý &amp; Hóa Học Đặc Trưng</h2>
+                                <p class="text-xs font-mono text-slate-400">Phân tử hai nguyên tử Br₂ • Liên kết đơn Br–Br (193 kJ/mol)</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Trạng thái ở 25 °C &amp; áp suất 1 atm</span>
+                                <span class="font-mono font-bold text-orange-300">Chất lỏng đỏ nâu bốc khói (Br₂)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Áp suất hơi bão hòa ở 25 °C</span>
+                                <span class="font-mono font-bold text-amber-300">28,6 kPa (~214 mmHg)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Độ tan trong nước (25 °C)</span>
+                                <span class="font-mono font-bold text-cyan-300">33,6 g/L (Nước Brom màu cam vàng)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Thế điện cực chuẩn E°(Br₂ / 2Br⁻)</span>
+                                <span class="font-mono font-bold text-emerald-300">+1,066 V (Oxi hóa I⁻ thành I₂)</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Tỷ lệ đồng vị bền tự nhiên</span>
+                                <span class="font-mono font-bold text-red-300">⁷⁹Br: 50,69% • ⁸¹Br: 49,31% (≈ 1 : 1)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Chỉ có 2 nguyên tố lỏng ở 25 °C: Br (35) &amp; Hg (80)</span>
+                        <span class="text-orange-300">Nguồn chính: Nước biển &amp; Biển Chết</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Tab tương tác & Biểu đồ Canvas (UV-Vis Br₂, Phổ khối M/M+2, Quang phổ Br I, Trạng thái oxi hóa) -->
+            <div class="rounded-3xl glass-card border border-orange-500/35 p-6 sm:p-8 shadow-br-crimson space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-amber-300">4 Chế độ phân tích quang phổ &amp; hóa học Brom (Br - 35)</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Phổ Hấp Thụ UV-Vis Br₂, Phổ Khối ⁷⁹Br:⁸¹Br, Vạch Phát Xạ Br I &amp; Số Oxi Hóa
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnBrTabUv"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-500 text-white transition-all cursor-pointer">
+                            Phổ UV-Vis Br₂
+                        </button>
+                        <button type="button" id="btnBrTabMs"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Phổ khối M / M+2
+                        </button>
+                        <button type="button" id="btnBrTabSpec"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Quang phổ Br I
+                        </button>
+                        <button type="button" id="btnBrTabOx"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-red-300 hover:text-white transition-all cursor-pointer">
+                            Trạng thái oxi hóa
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột thông tin chi tiết tab đang chọn -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="brStateSwatch" class="w-6 h-6 rounded-full bg-orange-500 shadow-[0_0_16px_rgba(234,88,12,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="brStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 border border-orange-400/40 text-orange-200 font-mono text-xs font-bold">
+                                Phổ hấp thụ UV-Vis • Đỉnh rộng λ_max ≈ 416 nm
+                            </span>
+                        </div>
+
+                        <h4 id="brStateTitle" class="text-xl font-bold text-white">
+                            Tại Sao Hơi &amp; Chất Lỏng Br₂ Có Màu Đỏ Nâu Đậm?
+                        </h4>
+
+                        <p id="brStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Phân tử <strong class="text-orange-300">Br₂</strong> hấp thụ mạnh bức xạ trong vùng ánh sáng tím và xanh lam với dải hấp thụ rộng đạt cực đại tại <span class="font-mono text-cyan-300">λ_max ≈ 415–420 nm</span> (chuyển dịch electron <span class="font-mono text-amber-300">π* → σ*</span>) cùng vai hấp thụ yếu quanh <span class="font-mono text-rose-300">495 nm</span>. Vì ánh sáng xanh–tím bị hấp thụ nên ánh sáng truyền qua và phản xạ mang sắc <strong class="text-orange-300">đỏ nâu cam đặc trưng</strong>.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Thông số đặc trưng:</div>
+                            <div id="brStateHighlight" class="text-amber-300 font-bold text-sm">λ_max = 416 nm • ε ≈ 200 L·mol⁻¹·cm⁻¹ • Bước chuyển π* → σ*</div>
+                            <div id="brStateNote" class="text-slate-400 font-sans pt-1">
+                                Khi phản ứng cộng vào anken hoặc khử thành Br⁻, liên kết Br–Br đứt làm dải 416 nm biến mất hoàn toàn (mất màu).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ Canvas tương tác -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div id="brChartHeaderTitle" class="text-xs font-mono font-bold text-white">
+                                    PHỔ HẤP THỤ UV-VIS CỦA HƠI &amp; DUNG DỊCH Br₂ (300 – 700 nm)
+                                </div>
+                                <div id="brSpecHoverReadout" class="text-[11px] font-mono text-cyan-300 mt-0.5">
+                                    Di chuột qua biểu đồ để xem đường gióng crosshair và thông số chi tiết
+                                </div>
+                            </div>
+                            <span id="brSpecModeTag" class="px-2.5 py-1 rounded-lg bg-orange-500/15 border border-orange-400/35 text-orange-200 font-mono text-[11px] self-start sm:self-auto">
+                                300–700 nm • λ_max 416 nm
+                            </span>
+                        </div>
+                        <canvas id="brSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="brCurveLegend" class="text-orange-300 font-bold">● Đường liền: Hấp thụ hơi Br₂ (%) • Đường đứt: Br₂ trong CCl₄ (%)</span>
+                            <span id="brAxisLegend" class="text-cyan-300">● Trục X: Bước sóng λ (300–700 nm) • Trục Y: Độ hấp thụ (%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHÒNG THÍ NGHIỆM ẢΟ KÉP (#lab) -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-red-950/35 glass-card-xl border border-orange-500/35 p-6 sm:p-10 shadow-br-crimson">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/90 border border-orange-400/40 text-orange-200 text-xs font-mono mb-2.5">
+                            <span>PHÒNG THÍ NGHIỆM ẢO KÉP BROM (Br - 35)</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                            Cân Bằng Pha &amp; Thuốc Thử Nước Brom | Khử Trùng HOBr &amp; Nhóm Halogen
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-orange-300">Chế độ A: Cân bằng Pha Br₂ &amp; Phản ứng Cộng Anken</strong> (điều chỉnh nhiệt độ <span class="font-mono text-amber-300">-20 °C đến 80 °C</span> quan sát chuyển pha rắn/lỏng đỏ nâu/hơi bốc khói, áp suất hơi bão hòa và nhỏ giọt dung dịch nước Brom vào <span class="font-mono text-cyan-300">Anken (C₂H₄)</span> mất màu tức thì vs <span class="font-mono text-slate-200">Ankan (C₂H₆)</span>) và <strong class="text-cyan-300">Chế độ B: Xử lý nước bằng Brom (HOBr / OBr⁻ theo pH 6,0–9,0) &amp; So sánh Nhóm 17</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi Chế độ A / Chế độ B -->
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnBrLabModeA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-500 text-white shadow-br-crimson transition-all cursor-pointer">
+                            Chế độ A: Pha Br₂ &amp; Cộng Anken
+                        </button>
+                        <button type="button" id="btnBrLabModeB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Khử trùng HOBr &amp; Nhóm 17
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & số đọc trực tiếp -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Cân bằng Pha Br₂ & Thuốc thử Nước Brom -->
+                        <div id="brPhaseAlkenePanel" class="bg-slate-950/90 p-5 rounded-2xl border border-orange-500/35 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="brTempSlider" class="text-xs sm:text-sm font-semibold text-white">Nhiệt độ bình kín Br₂ (-20 °C – 80 °C):</label>
+                                    <span id="brTempVal" class="text-lg font-mono font-extrabold text-orange-300">25 °C</span>
+                                </div>
+                                <input type="range" id="brTempSlider" min="-20" max="80" step="1" value="25"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-cyan-400 via-orange-500 to-red-600 accent-white">
+                            </div>
+
+                            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-xs font-mono space-y-1">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Trạng thái pha:</span>
+                                    <span id="brPhaseNameReadout" class="text-orange-300 font-bold">Lỏng đỏ nâu + Hơi bốc khói</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Áp suất hơi bão hòa Br₂:</span>
+                                    <span id="brVaporPressureReadout" class="text-amber-300 font-bold">28,6 kPa (214 mmHg)</span>
+                                </div>
+                            </div>
+
+                            <!-- Thí nghiệm nhỏ giọt nước Brom (Br₂) vào Anken vs Ankan -->
+                            <div class="p-3.5 rounded-xl bg-red-950/25 border border-orange-400/30 space-y-2.5">
+                                <div class="text-xs font-mono font-bold text-amber-300 uppercase">
+                                    Kiểm tra độ không no với dung dịch Br₂ (cam nâu):
+                                </div>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button type="button" id="btnDropAlkene"
+                                        class="py-2 px-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/45 text-emerald-200 font-mono text-[11px] font-bold transition-all cursor-pointer">
+                                        + Nhỏ Br₂ vào Anken (C₂H₄)
+                                    </button>
+                                    <button type="button" id="btnDropAlkane"
+                                        class="py-2 px-2.5 rounded-xl bg-orange-500/20 hover:bg-orange-500/30 border border-orange-400/45 text-orange-200 font-mono text-[11px] font-bold transition-all cursor-pointer">
+                                        + Nhỏ Br₂ vào Ankan (C₂H₆)
+                                    </button>
+                                </div>
+                                <div id="brReactionFeedback" class="text-xs text-slate-300 leading-relaxed bg-slate-950/80 p-2.5 rounded-lg border border-slate-800">
+                                    Chọn ống nghiệm <strong>Anken</strong> hoặc <strong>Ankan</strong> để nhỏ giọt dung dịch nước Brom màu cam nâu và quan sát hiện tượng!
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Khử trùng Hồ bơi HOBr / OBr⁻ theo pH & Nhóm 17 -->
+                        <div id="brSanitizerPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-cyan-500/35 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="brWaterPhSlider" class="text-sm font-semibold text-white">Độ pH nước hồ bơi / spa (6,0 – 9,0):</label>
+                                    <span id="brWaterPhVal" class="text-xl font-mono font-extrabold text-cyan-300">pH 7,6</span>
+                                </div>
+                                <input type="range" id="brWaterPhSlider" min="6.0" max="9.0" step="0.1" value="7.6"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-emerald-400 via-cyan-400 to-violet-500 accent-white">
+                            </div>
+
+                            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-xs font-mono space-y-1.5">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Axit hipobromơ (HOBr hoạt tính):</span>
+                                    <span id="hobrPctReadout" class="text-emerald-300 font-bold">90,9% (pK_a = 8,6)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Axit hipoclorơ (HOCl so sánh):</span>
+                                    <span id="hoclPctReadout" class="text-amber-300 font-bold">44,3% (pK_a = 7,5)</span>
+                                </div>
+                                <div class="text-[11px] text-slate-300 font-sans pt-1 border-t border-slate-800/70">
+                                    Vì <span class="font-mono text-cyan-300">pK_a(HOBr) = 8,6</span> cao hơn <span class="font-mono text-amber-300">pK_a(HOCl) = 7,5</span>, Brom giữ tỷ lệ dạng diệt khuẩn mạnh <span class="font-mono text-emerald-300">HOBr</span> vượt trội ở nước ấm pH 7,5–8,2!
+                                </div>
+                            </div>
+
+                            <!-- Bảng so sánh Nhóm 17 (Halogen): F, Cl, Br, I, At -->
+                            <div class="overflow-x-auto rounded-xl border border-slate-800">
+                                <table class="w-full text-left font-mono text-[11px]">
+                                    <thead class="bg-slate-900 text-slate-300 border-b border-slate-800">
+                                        <tr>
+                                            <th class="py-1.5 px-2">Ng.tố</th>
+                                            <th class="py-1.5 px-2">Trạng thái 25°C</th>
+                                            <th class="py-1.5 px-2">t_sôi (°C)</th>
+                                            <th class="py-1.5 px-2">χ Pauling</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-800/80 bg-slate-950/90 text-slate-300">
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-emerald-300">F (9)</td>
+                                            <td class="py-1.5 px-2">Khí vàng nhạt</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">-188,1</td>
+                                            <td class="py-1.5 px-2">3,98</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-lime-300">Cl (17)</td>
+                                            <td class="py-1.5 px-2">Khí vàng lục</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">-34,0</td>
+                                            <td class="py-1.5 px-2">3,16</td>
+                                        </tr>
+                                        <tr class="bg-orange-950/55">
+                                            <td class="py-1.5 px-2 font-extrabold text-orange-300">Br (35)</td>
+                                            <td class="py-1.5 px-2 text-amber-300 font-bold">Lỏng đỏ nâu</td>
+                                            <td class="py-1.5 px-2 text-amber-300 font-bold">58,8</td>
+                                            <td class="py-1.5 px-2 text-orange-200">2,96</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-violet-300">I (53)</td>
+                                            <td class="py-1.5 px-2">Rắn tím đen</td>
+                                            <td class="py-1.5 px-2 text-violet-300">184,3</td>
+                                            <td class="py-1.5 px-2">2,66</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-rose-300">At (85)</td>
+                                            <td class="py-1.5 px-2">Rắn phóng xạ</td>
+                                            <td class="py-1.5 px-2 text-slate-400">~337</td>
+                                            <td class="py-1.5 px-2">2,20</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú tóm tắt chế độ -->
+                        <div id="br35LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-orange-300">Phản ứng cộng ái điện tử (AE):</strong> Phân tử <span class="font-mono text-amber-300">Br₂</span> bị phân cực khi tiếp cận nối đôi <span class="font-mono text-cyan-300">C=C</span>, tạo ion trung gian bromoni vòng 3 cạnh và gắn 2 nguyên tử Br vào hai cacbon lân cận (<span class="font-mono text-emerald-300">CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br</span>), làm mất màu đỏ nâu ngay lập tức.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thời gian thực -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[410px] sm:min-h-[460px]" id="br35-lab-wrapper">
+                            <canvas id="br35LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="br35LabLeftTag" class="text-orange-300">CHẾ ĐỘ A: BÌNH CÂN BẰNG PHA Br₂ &amp; ỐNG NGHIỆM ANKEN / ANKAN</span>
+                                <span id="br35LabRightTag" class="text-cyan-300">t_nc = -7,2 °C • t_sôi = 58,8 °C</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ỨNG DỤNG THỰC TIỄN (#applications) & BÀI TRẮC NGHIỆM 3 CÂU HỎI (#quiz) -->
+        <section id="applications" class="scroll-mt-20 space-y-16">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full br-badge-grad shadow-br-crimson"></span>
+                        Ứng Dụng Công Nghiệp, Năng Lượng &amp; Y Dược Của Brom (Br - 35)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Từ chất chống cháy bảo vệ thiết bị điện tử và pin dòng chảy kẽm–brom đến dung dịch khoan giếng sâu và tổng hợp hữu cơ.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Thẻ 1: Chất chống cháy brom hóa & Tổng hợp hữu cơ -->
+                    <div class="group rounded-2xl glass-card border border-slate-800/80 hover:border-orange-500/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-red-600/20 border border-orange-400/35 flex items-center justify-center text-orange-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Chất chống cháy &amp; Trung gian hữu cơ</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Các hợp chất chống cháy brom hóa (<span class="font-mono text-orange-300">BFRs</span> như TBBPA trong bảng mạch PCB) giải phóng gốc tự do <span class="font-mono text-amber-300">Br•</span> khi gặp nhiệt cao để dập tắt phản ứng dây chuyền của ngọn lửa. Trong hóa hữu cơ, dẫn xuất brom ankyl/aryl là tác nhân Grignard và phản ứng ghép cặp Suzuki–Miyaura thiết yếu.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 2: Khử trùng nước hồ bơi, spa & tháp giải nhiệt -->
+                    <div class="group rounded-2xl glass-card border border-slate-800/80 hover:border-cyan-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/35 flex items-center justify-center text-cyan-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Khử trùng nước hồ bơi &amp; Spa (HOBr)</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Viên nén <span class="font-mono text-cyan-300">BCDMH</span> giải phóng axit hipobromơ (<span class="font-mono text-emerald-300">HOBr</span>) ổn định ở nhiệt độ cao và độ pH 7,5–8,2. Khác với cloramin gây cay mắt, <strong class="text-slate-200">bromamin (NH₂Br)</strong> vẫn duy trì hiệu lực diệt khuẩn mạnh mà ít gây kích ứng da và mùi khó chịu.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 3: Dung dịch khoan dầu khí & Pin dòng chảy Zn-Br₂ -->
+                    <div class="group rounded-2xl glass-card border border-slate-800/80 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center text-amber-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Dung dịch khoan &amp; Pin dòng chảy Zn–Br₂</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Dung dịch muối <span class="font-mono text-amber-300">CaBr₂</span> và <span class="font-mono text-orange-300">ZnBr₂</span> không chứa hạt rắn đạt tỷ trọng tới <span class="font-mono text-white">2,3 g/cm³</span> giúp cân bằng áp suất giếng khoan dầu khí sâu. Đồng thời, <strong class="text-slate-200">pin dòng chảy Kẽm–Brom (Zn–Br₂)</strong> lưu trữ năng lượng tái tạo quy mô lưới điện.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 4: Nhiếp ảnh AgBr & Dược phẩm / Nông dược -->
+                    <div class="group rounded-2xl glass-card border border-slate-800/80 hover:border-red-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-red-500/15 border border-red-400/35 flex items-center justify-center text-red-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Nhiếp ảnh AgBr &amp; Tổng hợp dược phẩm</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Tinh thể <span class="font-mono text-amber-300">Bạc bromua (AgBr)</span> nhạy sáng là nền tảng của phim ảnh bạc halogenua truyền thống. Trong y dược, nguyên tử Brom xuất hiện trong nhiều thuốc giãn phế quản (<em class="text-slate-200">Ipratropium bromide</em>), thuốc nhỏ mắt và chất chỉ thị <em class="text-cyan-300">Bromothymol blue</em>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. BÀI TRẮC NGHIỆM 3 CÂU HỎI TƯƠNG TÁC (#quiz) -->
+            <div id="quiz" class="rounded-3xl glass-card border border-slate-800/80 p-6 sm:p-8 scroll-mt-20">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-orange-400 uppercase tracking-wider">Kiểm tra kiến thức nguyên tố Brom (Br - 35)</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Brom (Br - 35)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="br35QuizScore" class="text-amber-300 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetBr35QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="br35QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER KHOA HỌC -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full br-badge-grad animate-pulse"></span>
+                <span>Br-35 · BROMINE (⁷⁹Br 50,69% &amp; ⁸¹Br 49,31%) • BALARD (1826) &amp; LÖWIG (1825)</span>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Z = 35 • 79,904 u • [Ar] 3d¹⁰ 4s² 4p⁵ • Chu kỳ 4, Nhóm 17 (Halogen) • Brōmos (Mùi hắc)
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // =========================================================================
+            // 1. Ô NGUYÊN TỐ TUẦN HOÀN TƯƠNG TÁC Br - 35 (Chế độ A & Chế độ B)
+            // =========================================================================
+            const br35PeriodicTile = document.getElementById('br35PeriodicTile');
+            const toggleBr35TileBtn = document.getElementById('toggleBr35TileBtn');
+            const toggleBr35TileLabel = document.getElementById('toggleBr35TileLabel');
+            const tileZ35 = document.getElementById('tileZ35');
+            const tileBadge35 = document.getElementById('tileBadge35');
+            const tileSymbol35 = document.getElementById('tileSymbol35');
+            const tileSub35 = document.getElementById('tileSub35');
+            const tileKey1Label = document.getElementById('tileKey1Label');
+            const tileKey1Val = document.getElementById('tileKey1Val');
+            const tileKey2Label = document.getElementById('tileKey2Label');
+            const tileKey2Val = document.getElementById('tileKey2Val');
+            const tileSummary35 = document.getElementById('tileSummary35');
+            let isBrModeA = true;
+
+            function toggleBr35TileMode() {
+                isBrModeA = !isBrModeA;
+                if (isBrModeA) {
+                    br35PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-orange-500/70 shadow-br-crimson transition-all duration-500 hover:scale-[1.02]';
+                    tileZ35.className = 'font-mono text-4xl font-extrabold text-orange-400 transition-colors';
+                    tileBadge35.className = 'inline-block px-2.5 py-0.5 rounded-full bg-orange-500/20 text-orange-200 font-mono text-[10px] border border-orange-400/45 transition-all';
+                    tileBadge35.textContent = 'Halogen lỏng đỏ nâu & Nhóm 17';
+                    tileSymbol35.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-orange-200 to-red-400 drop-shadow-[0_0_22px_rgba(234,88,12,0.7)] transition-all duration-500';
+                    tileSub35.className = 'text-xs font-mono text-amber-300 mt-1';
+                    tileSub35.textContent = '79,904 u • [Ar] 3d¹⁰ 4s² 4p⁵ • Lỏng (25 °C)';
+                    tileKey1Label.textContent = 'Khoảng lỏng (1 atm):';
+                    tileKey1Val.textContent = '-7,2 °C → 58,8 °C';
+                    tileKey2Label.textContent = 'Họ Halogen (Nhóm 17):';
+                    tileKey2Val.textContent = 'F – Cl – Br – I – At';
+                    tileSummary35.textContent = 'Phi kim duy nhất ở thể lỏng ở điều kiện tiêu chuẩn; tính oxi hóa mạnh hơn I₂ nhưng yếu hơn Cl₂.';
+                    toggleBr35TileLabel.textContent = 'Chế độ B: Đồng vị ⁷⁹Br/⁸¹Br & Phổ khối 1:1';
+                } else {
+                    br35PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-cyan-400/70 shadow-br-cyan transition-all duration-500 hover:scale-[1.02]';
+                    tileZ35.className = 'font-mono text-4xl font-extrabold text-cyan-300 transition-colors';
+                    tileBadge35.className = 'inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-200 font-mono text-[10px] border border-cyan-400/45 transition-all';
+                    tileBadge35.textContent = 'Đồng vị ⁷⁹Br/⁸¹Br & Phổ khối 1:1';
+                    tileSymbol35.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-cyan-200 to-amber-300 drop-shadow-[0_0_22px_rgba(6,182,212,0.7)] transition-all duration-500';
+                    tileSub35.className = 'text-xs font-mono text-cyan-300 mt-1';
+                    tileSub35.textContent = '⁷⁹Br (50,69%) • ⁸¹Br (49,31%) • λ_max = 416 nm';
+                    tileKey1Label.textContent = 'Cặp pic phổ khối (1 Br):';
+                    tileKey1Val.textContent = 'M : (M + 2) ≈ 1 : 1';
+                    tileKey2Label.textContent = 'Bộ ba pic (2 Br):';
+                    tileKey2Val.textContent = 'M : M+2 : M+4 = 1:2:1';
+                    tileSummary35.textContent = 'Dấu vân tay nhận diện tức thì hợp chất hữu cơ chứa Brom trên phổ khối lượng MS (tỷ lệ 50,69 : 49,31).';
+                    toggleBr35TileLabel.textContent = 'Chế độ A: Halogen lỏng đỏ nâu & Nhóm 17';
+                }
+            }
+
+            toggleBr35TileBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleBr35TileMode();
+            });
+            br35PeriodicTile.addEventListener('click', toggleBr35TileMode);
+            br35PeriodicTile.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleBr35TileMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ⁷⁹Br / ⁸¹Br TƯƠNG TÁC
+            // (35p + 44n hoặc 35p + 46n, 4 lớp vỏ: K:2, L:8, M:18, N:7)
+            // =========================================================================
+            const atomCanvas = document.getElementById('br35AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('br35-atom-wrapper');
+
+            const br35PhotoPulseBtn = document.getElementById('br35PhotoPulseBtn');
+            const br35PlayPauseBtn = document.getElementById('br35PlayPauseBtn');
+            const btnIso79 = document.getElementById('btnIso79');
+            const btnIso81 = document.getElementById('btnIso81');
+            const br35SpeedSlider = document.getElementById('br35SpeedSlider');
+            const br35SpeedValue = document.getElementById('br35SpeedValue');
+            const toggleBr35OrbitsBtn = document.getElementById('toggleBr35OrbitsBtn');
+            const toggleBr35OrbitsKnob = document.getElementById('toggleBr35OrbitsKnob');
+            const toggleBr353DBtn = document.getElementById('toggleBr353DBtn');
+            const toggleBr35ValenceBtn = document.getElementById('toggleBr35ValenceBtn');
+
+            const br35NucleusHud = document.getElementById('br35NucleusHud');
+            const br35PulseHud = document.getElementById('br35PulseHud');
+            const atomDescIsoText = document.getElementById('atomDescIsoText');
+            const legendNeutronCount = document.getElementById('legendNeutronCount');
+            const br35ShellDetail = document.getElementById('br35ShellDetail');
+
+            let br35AtomPlaying = true;
+            let br35Speed = 1.0;
+            let showBr35Orbits = true;
+            let br35Is3D = true;
+            let brValenceEmphasis = true;
+            let lastBr35AtomTs = 0;
+            let br35SimTime = 0;
+            let activeBrShell = 'N';
+            let activeIsotopeMass = 79; // 79 hoặc 81
+            let photoDissocTimer = 0;
+
+            // 4 lớp vỏ của Brom (Z = 35): K:2, L:8, M:18, N:7 => 35 electron
+            const br35Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.23, speed: 2.55, tiltY: 0.44, angle: 0.22 },
+                { name: 'L', count: 8,  radiusRatio: 0.43, speed: 1.98, tiltY: 0.44, angle: -0.26 },
+                { name: 'M', count: 18, radiusRatio: 0.66, speed: 1.48, tiltY: 0.44, angle: 0.30 },
+                { name: 'N', count: 7,  radiusRatio: 0.89, speed: 1.08, tiltY: 0.44, angle: -0.18 }
+            ];
+
+            const brShellDetailMap = {
+                K: '<strong class="text-orange-300 font-mono">Lớp K (n=1 • 2 e⁻ — 1s²):</strong> Lớp electron lõi trong cùng nằm sát hạt nhân 35 proton, chịu lực hút tĩnh điện lớn nhất.',
+                L: '<strong class="text-orange-300 font-mono">Lớp L (n=2 • 8 e⁻ — 2s² 2p⁶):</strong> Lớp bão hòa 8 electron cấu hình khí hiếm Neon giúp chắn một phần điện tích hạt nhân.',
+                M: '<strong class="text-cyan-300 font-mono">Lớp M (n=3 • 18 e⁻ — 3s² 3p⁶ 3d¹⁰):</strong> Phân lớp <span class="font-mono text-cyan-300">3d¹⁰</span> bão hòa đầy đủ tạo hiệu ứng chắn kém hơn s/p, làm tăng độ âm điện của Brom (<span class="font-mono text-amber-300">χ = 2,96</span>).',
+                N: '<strong class="text-amber-300 font-mono">Lớp N (n=4 • 7 e⁻ — 4s² 4p⁵):</strong> Thiếu đúng 1 electron để đạt cấu hình khí hiếm bền vững <span class="font-mono text-cyan-300">[Kr] (36 e⁻)</span>. Brom dễ dàng nhận 1 e⁻ tạo ion bromua <span class="font-mono text-orange-300">Br⁻</span>, góp chung 1 cặp electron tạo phân tử <span class="font-mono text-amber-300">Br₂</span> hoặc oxi hóa lên <span class="font-mono text-white">+1, +3, +5, +7</span>.'
+            };
+
+            function syncBrShellSelection() {
+                document.querySelectorAll('.br-shell-item').forEach(btn => {
+                    const k = btn.getAttribute('data-br-shell');
+                    const sel = k === activeBrShell;
+                    if (k === 'N') {
+                        btn.className = sel
+                            ? 'br-shell-item p-2 rounded-xl bg-orange-950/90 border-2 border-orange-400 transition-all cursor-pointer'
+                            : 'br-shell-item p-2 rounded-xl bg-orange-950/65 border border-orange-400/50 hover:border-orange-300 transition-all cursor-pointer';
+                    } else if (k === 'M') {
+                        btn.className = sel
+                            ? 'br-shell-item p-2 rounded-xl bg-cyan-950/90 border-2 border-cyan-300 transition-all cursor-pointer'
+                            : 'br-shell-item p-2 rounded-xl bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer';
+                    } else {
+                        btn.className = sel
+                            ? 'br-shell-item p-2 rounded-xl bg-slate-800 border-2 border-amber-400 transition-all cursor-pointer'
+                            : 'br-shell-item p-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-orange-400/60 transition-all cursor-pointer';
+                    }
+                });
+            }
+
+            document.querySelectorAll('.br-shell-item').forEach(btn => {
+                const k = btn.getAttribute('data-br-shell');
+                btn.addEventListener('click', () => {
+                    activeBrShell = k;
+                    syncBrShellSelection();
+                    if (brShellDetailMap[k]) {
+                        br35ShellDetail.innerHTML = brShellDetailMap[k];
+                    }
+                });
+            });
+
+            // Tạo hạt nhân ⁷⁹Br (35p + 44n) hoặc ⁸¹Br (35p + 46n)
+            let br35Nucleons = [];
+            function buildBrNucleons(massNumber) {
+                br35Nucleons = [];
+                for (let i = 0; i < massNumber; i++) {
+                    const phi = Math.acos(1 - 2 * (i + 0.5) / massNumber);
+                    const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                    const rLayer = Math.cbrt((i + 1) / massNumber);
+                    br35Nucleons.push({
+                        x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                        y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                        z: Math.cos(phi) * rLayer,
+                        isProton: i < 35,
+                        phase: i * 0.71
+                    });
+                }
+                for (let i = br35Nucleons.length - 1; i > 0; i--) {
+                    const j = (i * 35 + 17) % (i + 1);
+                    const tmp = br35Nucleons[i].isProton;
+                    br35Nucleons[i].isProton = br35Nucleons[j].isProton;
+                    br35Nucleons[j].isProton = tmp;
+                }
+            }
+            buildBrNucleons(79);
+
+            function setBrIsotope(mass) {
+                activeIsotopeMass = mass;
+                buildBrNucleons(mass);
+                if (mass === 79) {
+                    btnIso79.className = 'px-2.5 py-1 rounded-md bg-orange-500 text-white font-bold transition-all cursor-pointer';
+                    btnIso81.className = 'px-2.5 py-1 rounded-md text-cyan-300 hover:text-white font-bold transition-all cursor-pointer';
+                    br35NucleusHud.textContent = '⁷⁹Br (35p + 44n) • Độ phổ biến 50,69%';
+                    atomDescIsoText.textContent = '⁷⁹Br (50,69% — 35 proton + 44 neutron)';
+                    legendNeutronCount.textContent = '44';
+                } else {
+                    btnIso81.className = 'px-2.5 py-1 rounded-md bg-cyan-500 text-slate-950 font-bold transition-all cursor-pointer';
+                    btnIso79.className = 'px-2.5 py-1 rounded-md text-orange-300 hover:text-white font-bold transition-all cursor-pointer';
+                    br35NucleusHud.textContent = '⁸¹Br (35p + 46n) • Độ phổ biến 49,31%';
+                    atomDescIsoText.textContent = '⁸¹Br (49,31% — 35 proton + 46 neutron)';
+                    legendNeutronCount.textContent = '46';
+                }
+            }
+
+            btnIso79.addEventListener('click', () => setBrIsotope(79));
+            btnIso81.addEventListener('click', () => setBrIsotope(81));
+
+            const incidentPhotons = [];
+            const radicalWaves = [];
+
+            function triggerBrPhotoDissociation() {
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+
+                photoDissocTimer = 1.0;
+
+                // Bắn photon ánh sáng xanh-tím (~416 nm) vào lớp hóa trị 4p⁵
+                for (let p = 0; p < 5; p++) {
+                    const offset = (p - 2) * 18;
+                    incidentPhotons.push({
+                        x: cx - width * 0.42,
+                        y: cy - height * 0.28 + offset,
+                        vx: 295,
+                        vy: 192,
+                        phase: p * 0.8,
+                        life: 1.0
+                    });
+                }
+
+                // Tỏa xung gốc tự do Br• (4s² 4p⁵)
+                for (let g = 0; g < 12; g++) {
+                    const ang = (g / 12) * Math.PI * 2 + 0.15;
+                    radicalWaves.push({
+                        x: cx + Math.cos(ang) * 44,
+                        y: cy + Math.sin(ang) * 44,
+                        vx: Math.cos(ang) * 215,
+                        vy: Math.sin(ang) * 215,
+                        angle: ang,
+                        phase: g * 0.55,
+                        life: 1.0
+                    });
+                }
+
+                br35PulseHud.textContent = 'QUANG PHÂN LY Br₂ + hν (416 nm) → 2 Br• • KÍCH THÍCH ĐIỆN TỬ 4p⁵!';
+            }
+
+            br35PhotoPulseBtn.addEventListener('click', triggerBrPhotoDissociation);
+
+            function resizeBr35AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeBr35AtomCanvas);
+            resizeBr35AtomCanvas();
+
+            br35PlayPauseBtn.addEventListener('click', () => {
+                br35AtomPlaying = !br35AtomPlaying;
+                br35PlayPauseBtn.textContent = br35AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+            });
+
+            br35SpeedSlider.addEventListener('input', (e) => {
+                br35Speed = parseFloat(e.target.value);
+                br35SpeedValue.textContent = br35Speed.toFixed(1) + 'x';
+            });
+
+            toggleBr35OrbitsBtn.addEventListener('click', () => {
+                showBr35Orbits = !showBr35Orbits;
+                toggleBr35OrbitsBtn.setAttribute('aria-pressed', showBr35Orbits);
+                toggleBr35OrbitsBtn.classList.toggle('bg-orange-500', showBr35Orbits);
+                toggleBr35OrbitsBtn.classList.toggle('bg-slate-700', !showBr35Orbits);
+                toggleBr35OrbitsKnob.classList.toggle('translate-x-5', showBr35Orbits);
+                toggleBr35OrbitsKnob.classList.toggle('translate-x-0', !showBr35Orbits);
+            });
+
+            toggleBr353DBtn.addEventListener('click', () => {
+                br35Is3D = !br35Is3D;
+                toggleBr353DBtn.textContent = br35Is3D ? 'Chế độ: 3D' : 'Chế độ: 2D';
+            });
+
+            toggleBr35ValenceBtn.addEventListener('click', () => {
+                brValenceEmphasis = !brValenceEmphasis;
+                toggleBr35ValenceBtn.textContent = brValenceEmphasis ? 'Bật (7e⁻)' : 'Tắt';
+            });
+
+            function renderBr35Atom(timestamp) {
+                if (!lastBr35AtomTs) lastBr35AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastBr35AtomTs) / 1000);
+                lastBr35AtomTs = timestamp;
+                if (br35AtomPlaying) {
+                    br35SimTime += dt * br35Speed;
+                }
+                if (photoDissocTimer > 0) {
+                    photoDissocTimer = Math.max(0, photoDissocTimer - dt * 1.15);
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.96);
+                aura.addColorStop(0, `rgba(185, 28, 28, ${0.22 + photoDissocTimer * 0.25})`);
+                aura.addColorStop(0.55, `rgba(234, 88, 12, ${0.13 + photoDissocTimer * 0.22})`);
+                aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                aCtx.fillStyle = aura;
+                aCtx.fillRect(0, 0, width, height);
+
+                if (photoDissocTimer > 0) {
+                    const shockR = (1 - photoDissocTimer) * maxR * 0.96;
+                    aCtx.beginPath();
+                    aCtx.arc(cx, cy, shockR, 0, Math.PI * 2);
+                    aCtx.strokeStyle = `rgba(234, 88, 12, ${photoDissocTimer * 0.85})`;
+                    aCtx.lineWidth = 2.6;
+                    aCtx.stroke();
+                }
+
+                // Vẽ photon xanh-tím (416 nm) đi tới
+                for (let i = incidentPhotons.length - 1; i >= 0; i--) {
+                    const p = incidentPhotons[i];
+                    if (br35AtomPlaying) {
+                        p.x += p.vx * dt;
+                        p.y += p.vy * dt;
+                        p.life -= dt * 1.25;
+                        p.phase += dt * 34;
+                    }
+                    if (p.life <= 0) {
+                        incidentPhotons.splice(i, 1);
+                        continue;
+                    }
+                    aCtx.save();
+                    aCtx.translate(p.x, p.y);
+                    aCtx.rotate(Math.atan2(p.vy, p.vx));
+                    aCtx.beginPath();
+                    for (let wx = -16; wx <= 16; wx += 2) {
+                        const wy = Math.sin(wx * 0.6 - p.phase) * 4.2;
+                        if (wx === -16) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = `rgba(56, 189, 248, ${p.life})`;
+                    aCtx.lineWidth = 2.2;
+                    aCtx.shadowBlur = 12;
+                    aCtx.shadowColor = '#06b6d4';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                // Vẽ xung gốc tự do Br• tỏa ra
+                for (let i = radicalWaves.length - 1; i >= 0; i--) {
+                    const w = radicalWaves[i];
+                    if (br35AtomPlaying) {
+                        w.x += w.vx * dt;
+                        w.y += w.vy * dt;
+                        w.life -= dt * 0.9;
+                        w.phase += dt * 28;
+                    }
+                    if (w.life <= 0) {
+                        radicalWaves.splice(i, 1);
+                        continue;
+                    }
+                    aCtx.save();
+                    aCtx.translate(w.x, w.y);
+                    aCtx.rotate(w.angle);
+                    aCtx.beginPath();
+                    for (let wx = -13; wx <= 13; wx += 2) {
+                        const wy = Math.sin(wx * 0.55 - w.phase) * 3.5;
+                        if (wx === -13) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = `rgba(251, 146, 60, ${w.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = '#ea580c';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                br35Shells.forEach((shell, sIdx) => {
+                    const exciteBoost = (sIdx === 3 && photoDissocTimer > 0) ? (1 + photoDissocTimer * 0.08) : 1;
+                    const r = maxR * shell.radiusRatio * exciteBoost;
+                    const tiltY = br35Is3D ? shell.tiltY : 1.0;
+                    const rot = br35Is3D ? shell.angle : 0;
+                    const isSelectedShell = shell.name === activeBrShell;
+
+                    if (showBr35Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        if (isSelectedShell) {
+                            aCtx.strokeStyle = 'rgba(245, 158, 11, 0.88)';
+                            aCtx.lineWidth = 2.4;
+                        } else if (sIdx === 3) {
+                            aCtx.strokeStyle = brValenceEmphasis ? 'rgba(234, 88, 12, 0.60)' : 'rgba(148, 163, 184, 0.25)';
+                            aCtx.lineWidth = brValenceEmphasis ? 1.8 : 1.1;
+                        } else if (sIdx === 2) {
+                            aCtx.strokeStyle = 'rgba(6, 182, 212, 0.42)';
+                            aCtx.lineWidth = 1.4;
+                        } else {
+                            aCtx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+                            aCtx.lineWidth = 1.1;
+                        }
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + br35SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = br35Is3D ? Math.sin(theta) * r : 4;
+
+                        // Trên lớp N (7 electron): 5 electron 4p⁵ (cam hổ phách) & 2 electron 4s² (đỏ sáng)
+                        const isN4p = sIdx === 3 && e < 5;
+                        const isN4s = sIdx === 3 && e >= 5;
+                        const isM3d = sIdx === 2 && e >= 8;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            isN4p,
+                            isN4s,
+                            isM3d,
+                            isSelectedShell
+                        });
+                    }
+                });
+
+                const vibAmp = br35AtomPlaying ? 1.1 : 0;
+                const nVibX = Math.sin(timestamp * 0.025) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.029) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(15, maxR * 0.095)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.3);
+                        nGlow.addColorStop(0, 'rgba(185, 28, 28, 0.65)');
+                        nGlow.addColorStop(0.55, 'rgba(234, 88, 12, 0.28)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.3, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = br35SimTime * 0.6;
+                        const sortedNuc = br35Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.021 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.024 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(2.3, item.radius * 0.22);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#f87171' : '#991b1b';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? (activeIsotopeMass === 81 ? '#a5f3fc' : '#e2e8f0') : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = br35Is3D ? (1 + (item.z / maxR) * 0.22) : 1;
+                        const valActive = brValenceEmphasis && (item.isN4p || item.isN4s);
+                        const highlight = valActive || item.isM3d || item.isSelectedShell;
+                        const eRad = Math.max(2.4, (valActive ? 5.2 : (highlight ? 3.8 : 2.9)) * scale);
+
+                        if (item.isN4p && brValenceEmphasis) {
+                            aCtx.shadowBlur = 18;
+                            aCtx.shadowColor = '#f59e0b';
+                            aCtx.fillStyle = '#fde68a';
+                        } else if (item.isN4s && brValenceEmphasis) {
+                            aCtx.shadowBlur = 16;
+                            aCtx.shadowColor = '#ea580c';
+                            aCtx.fillStyle = '#fed7aa';
+                        } else if (item.isM3d) {
+                            aCtx.shadowBlur = 11;
+                            aCtx.shadowColor = '#06b6d4';
+                            aCtx.fillStyle = '#bae6fd';
+                        } else if (item.isSelectedShell) {
+                            aCtx.shadowBlur = 9;
+                            aCtx.shadowColor = '#f59e0b';
+                            aCtx.fillStyle = '#fde68a';
+                        } else {
+                            aCtx.shadowBlur = 5;
+                            aCtx.shadowColor = '#cbd5e1';
+                            aCtx.fillStyle = '#e2e8f0';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                requestAnimationFrame(renderBr35Atom);
+            }
+            requestAnimationFrame(renderBr35Atom);
+
+
+            // =========================================================================
+            // 3. 4 TAB ('Phổ UV-Vis Br₂', 'Phổ khối M / M+2', 'Quang phổ Br I', 'Trạng thái oxi hóa')
+            // & BIỂU ĐỒ CANVAS TƯƠNG TÁC
+            // =========================================================================
+            const btnBrTabUv = document.getElementById('btnBrTabUv');
+            const btnBrTabMs = document.getElementById('btnBrTabMs');
+            const btnBrTabSpec = document.getElementById('btnBrTabSpec');
+            const btnBrTabOx = document.getElementById('btnBrTabOx');
+
+            const brStateSwatch = document.getElementById('brStateSwatch');
+            const brStateBadge = document.getElementById('brStateBadge');
+            const brStateTitle = document.getElementById('brStateTitle');
+            const brStateDesc = document.getElementById('brStateDesc');
+            const brStateHighlight = document.getElementById('brStateHighlight');
+            const brStateNote = document.getElementById('brStateNote');
+            const brChartHeaderTitle = document.getElementById('brChartHeaderTitle');
+            const brSpecHoverReadout = document.getElementById('brSpecHoverReadout');
+            const brSpecModeTag = document.getElementById('brSpecModeTag');
+            const brCurveLegend = document.getElementById('brCurveLegend');
+            const brAxisLegend = document.getElementById('brAxisLegend');
+            const brSpecCanvas = document.getElementById('brSpectrumCanvas');
+            const sCtx = brSpecCanvas.getContext('2d');
+
+            let activeBrTab = 'uv'; // 'uv' | 'ms' | 'spec' | 'ox'
+            let brHoverRatio = 0.29;
+
+            function selectBrTab(mode) {
+                activeBrTab = mode;
+
+                btnBrTabUv.className = mode === 'uv'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-500 text-white transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-orange-300 hover:text-white transition-all cursor-pointer';
+
+                btnBrTabMs.className = mode === 'ms'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+
+                btnBrTabSpec.className = mode === 'spec'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+
+                btnBrTabOx.className = mode === 'ox'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-red-500 text-white transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-red-300 hover:text-white transition-all cursor-pointer';
+
+                if (mode === 'uv') {
+                    brStateSwatch.className = 'w-6 h-6 rounded-full bg-orange-500 shadow-[0_0_16px_rgba(234,88,12,0.85)] flex-shrink-0 transition-all';
+                    brStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 border border-orange-400/40 text-orange-200 font-mono text-xs font-bold';
+                    brStateBadge.textContent = 'Phổ hấp thụ UV-Vis • Đỉnh rộng λ_max ≈ 416 nm';
+                    brStateTitle.textContent = 'Tại Sao Hơi & Chất Lỏng Br₂ Có Màu Đỏ Nâu Đậm?';
+                    brStateDesc.innerHTML = 'Phân tử <strong class="text-orange-300">Br₂</strong> hấp thụ mạnh bức xạ trong vùng ánh sáng tím và xanh lam với dải hấp thụ rộng đạt cực đại tại <span class="font-mono text-cyan-300">λ_max ≈ 415–420 nm</span> (chuyển dịch electron <span class="font-mono text-amber-300">π* → σ*</span>) cùng vai hấp thụ yếu quanh <span class="font-mono text-rose-300">495 nm</span>. Vì ánh sáng xanh–tím bị hấp thụ nên ánh sáng truyền qua và phản xạ mang sắc <strong class="text-orange-300">đỏ nâu cam đặc trưng</strong>.';
+                    brStateHighlight.textContent = 'λ_max = 416 nm • ε ≈ 200 L·mol⁻¹·cm⁻¹ • Bước chuyển π* → σ*';
+                    brStateNote.textContent = 'Khi phản ứng cộng vào anken hoặc khử thành Br⁻, liên kết Br–Br đứt làm dải 416 nm biến mất hoàn toàn (mất màu).';
+                    brChartHeaderTitle.textContent = 'PHỔ HẤP THỤ UV-VIS CỦA HƠI & DUNG DỊCH Br₂ (300 – 700 nm)';
+                    brSpecModeTag.textContent = '300–700 nm • λ_max 416 nm';
+                    brCurveLegend.textContent = '● Đường liền: Hấp thụ hơi Br₂ (%) • Đường đứt: Br₂ trong CCl₄ (%)';
+                    brCurveLegend.className = 'text-orange-300 font-bold';
+                    brAxisLegend.textContent = '● Trục X: Bước sóng λ (300–700 nm) • Trục Y: Độ hấp thụ (%)';
+                    brHoverRatio = 0.29;
+                } else if (mode === 'ms') {
+                    brStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all';
+                    brStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                    brStateBadge.textContent = 'Phổ khối lượng (MS) • Cặp pic M : M+2 ≈ 1 : 1';
+                    brStateTitle.textContent = 'Dấu Vân Tay Đồng Vị ⁷⁹Br (50,69%) & ⁸¹Br (49,31%) Trong Phổ Khối';
+                    brStateDesc.innerHTML = 'Vì hai đồng vị bền của Brom có độ phổ biến gần như bằng nhau (<span class="font-mono text-amber-300">50,69%</span> và <span class="font-mono text-cyan-300">49,31%</span>) và chênh nhau 2 đơn vị khối lượng, mọi mảnh ion chứa <strong class="text-white">1 nguyên tử Br</strong> đều xuất hiện dưới dạng <strong class="text-amber-300">cặp pic M và M+2 có chiều cao xấp xỉ 1 : 1</strong>. Khi phân tử chứa <strong class="text-orange-300">2 nguyên tử Br</strong> (như Br₂ hoặc 1,2-đibrometan), bộ ba pic <span class="font-mono text-cyan-300">M : M+2 : M+4</span> có tỷ lệ <strong class="font-mono text-white">1 : 2 : 1</strong>.';
+                    brStateHighlight.textContent = '1 nguyên tử Br → M : M+2 = 1 : 0,973 (≈ 1 : 1) | 2 nguyên tử Br → 1 : 2 : 1';
+                    brStateNote.textContent = 'So sánh với Clo (³⁵Cl:³⁷Cl = 3:1), cặp pic 1:1 của Brom là dấu hiệu nhận biết cực kỳ sắc nét trong hóa phân tích hữu cơ.';
+                    brChartHeaderTitle.textContent = 'MẪU PIC ĐỒNG VỊ PHỔ KHỐI CỦA HỢP CHẤT CHỨA 1 Br VÀ 2 Br';
+                    brSpecModeTag.textContent = 'MS • ⁷⁹Br : ⁸¹Br ≈ 1 : 1';
+                    brCurveLegend.textContent = '● Cột cam: Cụm 1 nguyên tử Br (1:1) • Cột lục lam: Cụm 2 nguyên tử Br (1:2:1)';
+                    brCurveLegend.className = 'text-amber-300 font-bold';
+                    brAxisLegend.textContent = '● Trục X: Khối lượng tương đối (M, M+2, M+4) • Trục Y: Cường độ tương đối (%)';
+                    brHoverRatio = 0.2;
+                } else if (mode === 'spec') {
+                    brStateSwatch.className = 'w-6 h-6 rounded-full bg-cyan-400 shadow-[0_0_16px_rgba(6,182,212,0.85)] flex-shrink-0 transition-all';
+                    brStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold';
+                    brStateBadge.textContent = 'Quang phổ phát xạ nguyên tử Br I (Vùng đỏ / Cận IR & Lam)';
+                    brStateTitle.textContent = 'Các Vạch Phát Xạ Đặc Trưng Của Nguyên Tử Brom Trung Hòa (Br I)';
+                    brStateDesc.innerHTML = 'Khi kích thích hơi Brom trong ống phóng điện khí hiếm, nguyên tử <strong class="text-cyan-300">Br I</strong> phát xạ các vạch mạnh nhất nằm ở vùng đỏ sâu và cận hồng ngoại tại <span class="font-mono text-red-300">700,52 nm</span>, <span class="font-mono text-orange-300">751,30 nm</span>, <span class="font-mono text-amber-300">827,24 nm</span> và <span class="font-mono text-rose-300">844,65 nm</span>, kèm các vạch xanh lam đặc trưng ở <span class="font-mono text-cyan-300">447,77 nm</span> và <span class="font-mono text-sky-300">470,49 nm</span>.';
+                    brStateHighlight.textContent = '827,24 nm (Cận IR mạnh nhất) • 751,30 nm • 700,52 nm (Đỏ) • 470,49 nm (Lam)';
+                    brStateNote.textContent = 'Ứng dụng trong quang phổ phát xạ plasma cảm ứng (ICP-OES) để kiểm tra dư lượng bromua và chất chống cháy.';
+                    brChartHeaderTitle.textContent = 'CÁC VẠCH QUANG PHỔ PHÁT XẠ ĐẶC TRƯNG CỦA NGUYÊN TỬ BROM (Br I)';
+                    brSpecModeTag.textContent = 'Vạch phổ Br I (447–845 nm)';
+                    brCurveLegend.textContent = '● Cột phát xạ: Cường độ tương đối (%) của các vạch Br I';
+                    brCurveLegend.className = 'text-cyan-300 font-bold';
+                    brAxisLegend.textContent = '● Trục X: Các vạch đặc trưng Br I (nm) • Trục Y: Cường độ (%)';
+                    brHoverRatio = 0.72;
+                } else {
+                    brStateSwatch.className = 'w-6 h-6 rounded-full bg-red-500 shadow-[0_0_16px_rgba(239,68,68,0.85)] flex-shrink-0 transition-all';
+                    brStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-500/15 border border-red-400/40 text-red-200 font-mono text-xs font-bold';
+                    brStateBadge.textContent = 'Các trạng thái oxi hóa: -1, 0, +1, +3, +5, +7';
+                    brStateTitle.textContent = 'Đa Dạng Trạng Thái Oxi Hóa Của Brom Trong Dung Dịch Nước';
+                    brStateDesc.innerHTML = 'Với cấu hình lớp ngoài <span class="font-mono text-amber-300">4s² 4p⁵</span> và obitan trống <span class="font-mono text-cyan-300">4d</span>, Brom thể hiện đầy đủ các số oxi hóa lẻ từ <strong class="text-emerald-300">-1 (ion Br⁻)</strong> bền nhất trong tự nhiên đến <strong class="text-cyan-300">+1 (BrO⁻, HOBr)</strong>, <strong class="text-amber-300">+3 (BrO₂⁻)</strong>, <strong class="text-orange-300">+5 (ion bromat BrO₃⁻)</strong> và <strong class="text-red-300">+7 (ion pebromat BrO₄⁻)</strong> — chất oxi hóa cực mạnh.';
+                    brStateHighlight.textContent = 'Br⁻ (-1) • Br₂ (0) • HOBr / BrO⁻ (+1) • BrO₂⁻ (+3) • BrO₃⁻ (+5) • BrO₄⁻ (+7)';
+                    brStateNote.textContent = 'Ion pebromat BrO₄⁻ (+7) khó tổng hợp hơn ClO₄⁻ và IO₄⁻ do hiện tượng "co rút lớp 3d" làm bền hóa cặp electron 4s².';
+                    brChartHeaderTitle.textContent = 'THẾ OXI HÓA CHUẨN E° (V) & ĐỘ BỀN CÁC TRẠNG THÁI OXI HÓA CỦA BROM';
+                    brSpecModeTag.textContent = 'Số oxi hóa -1 → +7';
+                    brCurveLegend.textContent = '● Cột biểu diễn: Thế khử chuẩn E°(X / Br⁻) (V) trong môi trường axit';
+                    brCurveLegend.className = 'text-red-300 font-bold';
+                    brAxisLegend.textContent = '● Trục X: Dạng tồn tại & Số oxi hóa • Trục Y: Thế khử chuẩn E° (V)';
+                    brHoverRatio = 0.65;
+                }
+                drawBrSpectrumChart();
+            }
+
+            btnBrTabUv.addEventListener('click', () => selectBrTab('uv'));
+            btnBrTabMs.addEventListener('click', () => selectBrTab('ms'));
+            btnBrTabSpec.addEventListener('click', () => selectBrTab('spec'));
+            btnBrTabOx.addEventListener('click', () => selectBrTab('ox'));
+
+            const brMsPeaks = [
+                { label: '1 Br: M (⁷⁹Br)', pct: 100, note: 'Tỷ lệ 50,69% (chuẩn 100%)', col: '#ea580c' },
+                { label: '1 Br: M+2 (⁸¹Br)', pct: 97.3, note: 'Tỷ lệ 49,31% (≈ 1 : 1 với M)', col: '#f59e0b' },
+                { label: '2 Br: M (⁷⁹Br₂)', pct: 51.4, note: 'Tỷ lệ 1 (25,7%)', col: '#06b6d4' },
+                { label: '2 Br: M+2 (⁷⁹Br⁸¹Br)', pct: 100, note: 'Tỷ lệ 2 (50,0%)', col: '#22d3ee' },
+                { label: '2 Br: M+4 (⁸¹Br₂)', pct: 48.6, note: 'Tỷ lệ 1 (24,3%)', col: '#38bdf8' }
+            ];
+
+            const brEmissionLines = [
+                { wl: '447,77 nm', pct: 48, label: 'Lam 447,77 nm', col: '#38bdf8' },
+                { wl: '470,49 nm', pct: 55, label: 'Lam 470,49 nm', col: '#06b6d4' },
+                { wl: '700,52 nm', pct: 76, label: 'Đỏ 700,52 nm', col: '#f87171' },
+                { wl: '751,30 nm', pct: 84, label: 'Đỏ sâu 751,30 nm', col: '#ea580c' },
+                { wl: '827,24 nm', pct: 100, label: 'Cận IR 827,24 nm (Mạnh nhất)', col: '#f59e0b' },
+                { wl: '844,65 nm', pct: 72, label: 'Cận IR 844,65 nm', col: '#ef4444' }
+            ];
+
+            const brOxidationStates = [
+                { state: 'Br⁻ (-1)', e0: 0.00, note: 'Ion bromua bền nhất trong tự nhiên', col: '#10b981' },
+                { state: 'Br₂ (0)', e0: 1.07, note: 'Chất lỏng đỏ nâu • E°(Br₂/Br⁻) = +1,07 V', col: '#ea580c' },
+                { state: 'HOBr (+1)', e0: 1.33, note: 'Axit hipobromơ khử trùng • E° = +1,33 V', col: '#06b6d4' },
+                { state: 'BrO₂⁻ (+3)', e0: 1.48, note: 'Ion bromit kém bền, dễ tự oxi hóa–khử', col: '#f59e0b' },
+                { state: 'BrO₃⁻ (+5)', e0: 1.42, note: 'Ion bromat bền trong kiềm • E° = +1,42 V', col: '#fb7185' },
+                { state: 'BrO₄⁻ (+7)', e0: 1.85, note: 'Ion pebromat oxi hóa cực mạnh • E° = +1,85 V', col: '#ef4444' }
+            ];
+
+            function drawBrSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = brSpecCanvas.getBoundingClientRect();
+                const width = rect.width || brSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                brSpecCanvas.width = width * dpr;
+                brSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 48;
+                const padR = 16;
+                const padT = 20;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                sCtx.font = '9px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'right';
+
+                if (activeBrTab === 'ox') {
+                    [2.0, 1.5, 1.0, 0.5, 0.0].forEach(v => {
+                        const y = padT + (1 - v / 2.0) * plotH;
+                        sCtx.fillStyle = '#94a3b8';
+                        sCtx.fillText(`${v.toFixed(1)}V`, padL - 6, y + 3);
+                        sCtx.beginPath();
+                        sCtx.moveTo(padL, y);
+                        sCtx.lineTo(padL + plotW, y);
+                        sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                        sCtx.stroke();
+                    });
+                } else {
+                    [100, 75, 50, 25, 0].forEach(pct => {
+                        const y = padT + (1 - pct / 100) * plotH;
+                        sCtx.fillStyle = '#94a3b8';
+                        sCtx.fillText(`${pct}%`, padL - 6, y + 3);
+                        sCtx.beginPath();
+                        sCtx.moveTo(padL, y);
+                        sCtx.lineTo(padL + plotW, y);
+                        sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                        sCtx.stroke();
+                    });
+                }
+
+                if (activeBrTab === 'uv') {
+                    // Thanh quang phổ 300 -> 700 nm
+                    const barGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                    barGrad.addColorStop(0.0, '#6d28d9');  // 300 nm UV
+                    barGrad.addColorStop(0.28, '#2563eb'); // 412 nm Tím-Lam (đỉnh hấp thụ Br2!)
+                    barGrad.addColorStop(0.45, '#06b6d4'); // 480 nm Lục lam
+                    barGrad.addColorStop(0.62, '#10b981'); // 548 nm Lục
+                    barGrad.addColorStop(0.78, '#f59e0b'); // 612 nm Cam
+                    barGrad.addColorStop(1.0, '#dc2626');  // 700 nm Đỏ
+                    sCtx.fillStyle = barGrad;
+                    sCtx.globalAlpha = 0.78;
+                    sCtx.fillRect(padL, padT + plotH + 4, plotW, 6);
+                    sCtx.globalAlpha = 1;
+
+                    sCtx.font = '10px "JetBrains Mono", monospace';
+                    sCtx.textAlign = 'center';
+                    [300, 380, 416, 500, 600, 700].forEach(wl => {
+                        const r = (wl - 300) / 400;
+                        const x = padL + r * plotW;
+                        sCtx.fillStyle = wl === 416 ? '#fde68a' : '#94a3b8';
+                        sCtx.fillText(`${wl} nm`, x, padT + plotH + 23);
+                        sCtx.beginPath();
+                        sCtx.moveTo(x, padT);
+                        sCtx.lineTo(x, padT + plotH);
+                        sCtx.strokeStyle = wl === 416 ? 'rgba(245, 158, 11, 0.35)' : 'rgba(71, 85, 105, 0.18)';
+                        sCtx.stroke();
+                    });
+
+                    function evalUvCurve(r) {
+                        const wl = 300 + r * 400;
+                        // Hơi Br2: đỉnh chính tại 416 nm + vai yếu tại 495 nm
+                        const vaporAbs = Math.min(100, Math.max(2,
+                            96 * Math.exp(-Math.pow((wl - 416) / 38, 2)) +
+                            28 * Math.exp(-Math.pow((wl - 495) / 34, 2))
+                        ));
+                        // Dung dịch Br2 trong CCl4: hơi dịch nhẹ về 412 nm và sắc nét hơn
+                        const solAbs = Math.min(100, Math.max(2,
+                            88 * Math.exp(-Math.pow((wl - 412) / 31, 2)) +
+                            18 * Math.exp(-Math.pow((wl - 488) / 28, 2))
+                        ));
+                        return { wl, vaporAbs, solAbs };
+                    }
+
+                    // Đường đứt: dung dịch Br2 trong CCl4
+                    sCtx.save();
+                    sCtx.setLineDash([5, 4]);
+                    sCtx.beginPath();
+                    for (let px = 0; px <= plotW; px++) {
+                        const { solAbs } = evalUvCurve(px / plotW);
+                        const y = padT + plotH * (1 - solAbs / 100);
+                        if (px === 0) sCtx.moveTo(padL + px, y);
+                        else sCtx.lineTo(padL + px, y);
+                    }
+                    sCtx.strokeStyle = 'rgba(6, 182, 212, 0.8)';
+                    sCtx.lineWidth = 1.8;
+                    sCtx.stroke();
+                    sCtx.restore();
+
+                    // Đường liền & vùng tô hơi Br2
+                    sCtx.beginPath();
+                    sCtx.moveTo(padL, padT + plotH);
+                    for (let px = 0; px <= plotW; px++) {
+                        const { vaporAbs } = evalUvCurve(px / plotW);
+                        const y = padT + plotH * (1 - vaporAbs / 100);
+                        sCtx.lineTo(padL + px, y);
+                    }
+                    sCtx.lineTo(padL + plotW, padT + plotH);
+                    sCtx.closePath();
+                    sCtx.fillStyle = 'rgba(234, 88, 12, 0.24)';
+                    sCtx.fill();
+
+                    sCtx.beginPath();
+                    for (let px = 0; px <= plotW; px++) {
+                        const { vaporAbs } = evalUvCurve(px / plotW);
+                        const y = padT + plotH * (1 - vaporAbs / 100);
+                        if (px === 0) sCtx.moveTo(padL + px, y);
+                        else sCtx.lineTo(padL + px, y);
+                    }
+                    sCtx.strokeStyle = '#ea580c';
+                    sCtx.lineWidth = 2.6;
+                    sCtx.stroke();
+
+                    // Đường gióng crosshair
+                    const hx = padL + brHoverRatio * plotW;
+                    const pt = evalUvCurve(brHoverRatio);
+                    const hy = padT + plotH * (1 - pt.vaporAbs / 100);
+
+                    sCtx.strokeStyle = 'rgba(248, 250, 252, 0.45)';
+                    sCtx.setLineDash([3, 3]);
+                    sCtx.beginPath();
+                    sCtx.moveTo(hx, padT);
+                    sCtx.lineTo(hx, padT + plotH);
+                    sCtx.moveTo(padL, hy);
+                    sCtx.lineTo(padL + plotW, hy);
+                    sCtx.stroke();
+                    sCtx.setLineDash([]);
+
+                    sCtx.beginPath();
+                    sCtx.arc(hx, hy, 5, 0, Math.PI * 2);
+                    sCtx.fillStyle = '#ea580c';
+                    sCtx.fill();
+
+                    const wlInt = Math.round(pt.wl);
+                    const absInt = Math.round(pt.vaporAbs);
+                    const tipText = `${wlInt} nm • Hấp thụ ${absInt}%`;
+
+                    sCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    const tw = sCtx.measureText(tipText).width + 14;
+                    const tx = Math.min(padL + plotW - tw - 4, Math.max(padL + 4, hx - tw * 0.5));
+                    const ty = Math.max(padT + 6, Math.min(padT + plotH - 24, hy - 22));
+                    sCtx.fillStyle = 'rgba(2, 6, 23, 0.92)';
+                    sCtx.strokeStyle = '#ea580c';
+                    sCtx.lineWidth = 1;
+                    sCtx.beginPath();
+                    sCtx.roundRect(tx, ty, tw, 18, 6);
+                    sCtx.fill();
+                    sCtx.stroke();
+                    sCtx.fillStyle = '#f8fafc';
+                    sCtx.textAlign = 'left';
+                    sCtx.fillText(tipText, tx + 7, ty + 12);
+
+                    brSpecHoverReadout.textContent =
+                        `λ = ${wlInt} nm • Hơi Br₂: ${absInt}% • Dung dịch Br₂/CCl₄: ${Math.round(pt.solAbs)}%`;
+                } else if (activeBrTab === 'ms') {
+                    // Biểu đồ phổ khối M : M+2 (1:1) và M : M+2 : M+4 (1:2:1)
+                    const count = brMsPeaks.length;
+                    const slotW = plotW / count;
+                    const selIdx = Math.min(count - 1, Math.max(0, Math.floor(brHoverRatio * count)));
+
+                    brMsPeaks.forEach((pk, idx) => {
+                        const bw = Math.min(34, slotW * 0.48);
+                        const bx = padL + idx * slotW + (slotW - bw) * 0.5;
+                        const barH = (pk.pct / 100) * plotH;
+                        const by = padT + plotH - barH;
+                        const isSel = idx === selIdx;
+
+                        sCtx.fillStyle = pk.col;
+                        sCtx.globalAlpha = isSel ? 0.95 : 0.68;
+                        sCtx.beginPath();
+                        sCtx.roundRect(bx, by, bw, barH, [6, 6, 0, 0]);
+                        sCtx.fill();
+                        sCtx.globalAlpha = 1;
+
+                        if (isSel) {
+                            sCtx.strokeStyle = '#ffffff';
+                            sCtx.lineWidth = 1.6;
+                            sCtx.stroke();
+                        }
+
+                        sCtx.font = isSel ? 'bold 9.5px "JetBrains Mono", monospace' : '8.5px "JetBrains Mono", monospace';
+                        sCtx.textAlign = 'center';
+                        sCtx.fillStyle = isSel ? '#fde68a' : '#cbd5e1';
+                        sCtx.fillText(pk.label.split(' ')[1], bx + bw * 0.5, padT + plotH + 15);
+                        sCtx.fillStyle = '#94a3b8';
+                        sCtx.fillText(pk.label.split(' ')[0] + ' Br', bx + bw * 0.5, padT + plotH + 26);
+                        sCtx.fillStyle = '#f8fafc';
+                        sCtx.fillText(`${pk.pct.toFixed(1).replace('.', ',')}%`, bx + bw * 0.5, by - 6);
+                    });
+
+                    const chosen = brMsPeaks[selIdx];
+                    brSpecHoverReadout.textContent =
+                        `Pic phổ khối ${chosen.label}: Cường độ ${chosen.pct.toFixed(1).replace('.', ',')}% • ${chosen.note}`;
+                } else if (activeBrTab === 'spec') {
+                    // Biểu đồ vạch quang phổ phát xạ Br I
+                    const count = brEmissionLines.length;
+                    const slotW = plotW / count;
+                    const selIdx = Math.min(count - 1, Math.max(0, Math.floor(brHoverRatio * count)));
+
+                    brEmissionLines.forEach((line, idx) => {
+                        const cx = padL + idx * slotW + slotW * 0.5;
+                        const barH = (line.pct / 100) * plotH;
+                        const topY = padT + plotH - barH;
+                        const isSel = idx === selIdx;
+
+                        sCtx.fillStyle = isSel ? 'rgba(6, 182, 212, 0.14)' : 'transparent';
+                        sCtx.fillRect(padL + idx * slotW + 4, padT, slotW - 8, plotH);
+
+                        sCtx.strokeStyle = line.col;
+                        sCtx.lineWidth = isSel ? 5 : 3;
+                        sCtx.shadowBlur = isSel ? 14 : 6;
+                        sCtx.shadowColor = line.col;
+                        sCtx.beginPath();
+                        sCtx.moveTo(cx, padT + plotH);
+                        sCtx.lineTo(cx, topY);
+                        sCtx.stroke();
+                        sCtx.shadowBlur = 0;
+
+                        sCtx.beginPath();
+                        sCtx.arc(cx, topY, isSel ? 5 : 3.5, 0, Math.PI * 2);
+                        sCtx.fillStyle = '#ffffff';
+                        sCtx.fill();
+
+                        sCtx.font = isSel ? 'bold 9.5px "JetBrains Mono", monospace' : '9px "JetBrains Mono", monospace';
+                        sCtx.textAlign = 'center';
+                        sCtx.fillStyle = isSel ? '#fde68a' : '#94a3b8';
+                        sCtx.fillText(line.wl.replace(' nm', ''), cx, padT + plotH + 16);
+                        sCtx.fillStyle = line.col;
+                        sCtx.fillText(`${line.pct}%`, cx, topY - 8);
+                    });
+
+                    const chosen = brEmissionLines[selIdx];
+                    brSpecHoverReadout.textContent =
+                        `Vạch Br I: ${chosen.label} • Cường độ tương đối: ${chosen.pct}%`;
+                } else {
+                    // Biểu đồ cột trạng thái oxi hóa và thế khử chuẩn E°
+                    const count = brOxidationStates.length;
+                    const slotW = plotW / count;
+                    const selIdx = Math.min(count - 1, Math.max(0, Math.floor(brHoverRatio * count)));
+
+                    brOxidationStates.forEach((st, idx) => {
+                        const bw = Math.min(36, slotW * 0.54);
+                        const bx = padL + idx * slotW + (slotW - bw) * 0.5;
+                        const barH = Math.max(6, (st.e0 / 2.0) * plotH);
+                        const by = padT + plotH - barH;
+                        const isSel = idx === selIdx;
+
+                        sCtx.fillStyle = st.col;
+                        sCtx.globalAlpha = isSel ? 0.95 : 0.68;
+                        sCtx.beginPath();
+                        sCtx.roundRect(bx, by, bw, barH, [6, 6, 0, 0]);
+                        sCtx.fill();
+                        sCtx.globalAlpha = 1;
+
+                        if (isSel) {
+                            sCtx.strokeStyle = '#ffffff';
+                            sCtx.lineWidth = 1.6;
+                            sCtx.stroke();
+                        }
+
+                        sCtx.font = isSel ? 'bold 9px "JetBrains Mono", monospace' : '8.5px "JetBrains Mono", monospace';
+                        sCtx.textAlign = 'center';
+                        sCtx.fillStyle = isSel ? '#fde68a' : '#cbd5e1';
+                        sCtx.fillText(st.state.split(' ')[0], bx + bw * 0.5, padT + plotH + 15);
+                        sCtx.fillStyle = '#94a3b8';
+                        sCtx.fillText(st.state.split(' ')[1], bx + bw * 0.5, padT + plotH + 26);
+                        sCtx.fillStyle = '#f8fafc';
+                        sCtx.fillText(`+${st.e0.toFixed(2).replace('.', ',')}V`, bx + bw * 0.5, by - 6);
+                    });
+
+                    const chosen = brOxidationStates[selIdx];
+                    brSpecHoverReadout.textContent =
+                        `Trạng thái ${chosen.state}: E° = +${chosen.e0.toFixed(2).replace('.', ',')} V • ${chosen.note}`;
+                }
+            }
+
+            brSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = brSpecCanvas.getBoundingClientRect();
+                const padL = 48;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                brHoverRatio = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                drawBrSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawBrSpectrumChart);
+            drawBrSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM ẢΟ KÉP (#lab)
+            // Chế độ A: Cân bằng Pha Br2 (-20 -> 80 °C) & Phản ứng Cộng Anken vs Ankan
+            // Chế độ B: Khử trùng nước HOBr / OBr- theo pH (6.0 -> 9.0) & Bảng Nhóm 17
+            // =========================================================================
+            const btnBrLabModeA = document.getElementById('btnBrLabModeA');
+            const btnBrLabModeB = document.getElementById('btnBrLabModeB');
+            const brPhaseAlkenePanel = document.getElementById('brPhaseAlkenePanel');
+            const brSanitizerPanel = document.getElementById('brSanitizerPanel');
+            const br35LabNoteCard = document.getElementById('br35LabNoteCard');
+            const br35LabLeftTag = document.getElementById('br35LabLeftTag');
+            const br35LabRightTag = document.getElementById('br35LabRightTag');
+
+            const brTempSlider = document.getElementById('brTempSlider');
+            const brTempVal = document.getElementById('brTempVal');
+            const brPhaseNameReadout = document.getElementById('brPhaseNameReadout');
+            const brVaporPressureReadout = document.getElementById('brVaporPressureReadout');
+            const btnDropAlkene = document.getElementById('btnDropAlkene');
+            const btnDropAlkane = document.getElementById('btnDropAlkane');
+            const brReactionFeedback = document.getElementById('brReactionFeedback');
+
+            const brWaterPhSlider = document.getElementById('brWaterPhSlider');
+            const brWaterPhVal = document.getElementById('brWaterPhVal');
+            const hobrPctReadout = document.getElementById('hobrPctReadout');
+            const hoclPctReadout = document.getElementById('hoclPctReadout');
+
+            const br35LabCanvas = document.getElementById('br35LabCanvas');
+            const lCtx = br35LabCanvas.getContext('2d');
+            const br35LabWrapper = document.getElementById('br35-lab-wrapper');
+
+            let currentBrLabMode = 'phase'; // 'phase' | 'sanitizer'
+            let brTempC = 25;
+            let waterPh = 7.6;
+
+            // Trạng thái thí nghiệm ống nghiệm Anken / Ankan
+            let alkeneColorAlpha = 0.0; // Mất màu nhanh về 0
+            let alkaneColorAlpha = 0.0; // Giữ màu cam nâu
+            let dropAnimTimer = 0;
+            let dropTargetTube = 'alkene';
+
+            function computeVaporPressureKpa(tC) {
+                // Xấp xỉ phương trình Antoine cho Br2 (tại 25 °C ~ 28,6 kPa; tại 58,8 °C ~ 101,3 kPa)
+                const tK = tC + 273.15;
+                const log10P = 5.018 - 1140 / (tK - 37.5);
+                return Math.max(1.2, Math.pow(10, log10P));
+            }
+
+            function updateBr35LabReadouts() {
+                brTempVal.textContent = `${brTempC} °C`;
+                const pKpa = computeVaporPressureKpa(brTempC);
+                const pMmhg = Math.round(pKpa * 7.5006);
+
+                if (brTempC < -7.2) {
+                    brPhaseNameReadout.textContent = 'Rắn tinh thể trực thoi Br₂ (< -7,2 °C)';
+                    brPhaseNameReadout.className = 'text-cyan-300 font-bold';
+                } else if (brTempC < 58.8) {
+                    brPhaseNameReadout.textContent = 'Lỏng đỏ nâu + Hơi bốc khói';
+                    brPhaseNameReadout.className = 'text-orange-300 font-bold';
+                } else {
+                    brPhaseNameReadout.textContent = 'Sôi hoàn toàn → Khí Br₂ đỏ nâu (≥ 58,8 °C)';
+                    brPhaseNameReadout.className = 'text-red-400 font-bold';
+                }
+
+                brVaporPressureReadout.textContent = `${pKpa.toFixed(1).replace('.', ',')} kPa (${pMmhg} mmHg)`;
+
+                brWaterPhVal.textContent = `pH ${waterPh.toFixed(1).replace('.', ',')}`;
+                // Phương trình Henderson-Hasselbalch: %HOX = 100 / (1 + 10^(pH - pKa))
+                const hobrPct = 100 / (1 + Math.pow(10, waterPh - 8.6));
+                const hoclPct = 100 / (1 + Math.pow(10, waterPh - 7.5));
+                hobrPctReadout.textContent = `${hobrPct.toFixed(1).replace('.', ',')}% (pK_a = 8,6)`;
+                hoclPctReadout.textContent = `${hoclPct.toFixed(1).replace('.', ',')}% (pK_a = 7,5)`;
+            }
+
+            btnDropAlkene.addEventListener('click', () => {
+                dropTargetTube = 'alkene';
+                dropAnimTimer = 1.0;
+                alkeneColorAlpha = 0.85;
+                brReactionFeedback.innerHTML =
+                    '<strong class="text-emerald-300">Mất màu đỏ nâu tức thì!</strong> <span class="font-mono text-white">CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br</span> (1,2-đibrometan không màu). Đây là thuốc thử đặc trưng nhận biết liên kết bội kém bền!';
+            });
+
+            btnDropAlkane.addEventListener('click', () => {
+                dropTargetTube = 'alkane';
+                dropAnimTimer = 1.0;
+                alkaneColorAlpha = 0.82;
+                brReactionFeedback.innerHTML =
+                    '<strong class="text-orange-300">Không mất màu ở điều kiện thường!</strong> Ankan (<span class="font-mono text-white">C₂H₆</span>) chỉ có liên kết đơn σ bền vững nên dung dịch giữ nguyên sắc <strong class="text-amber-300">cam nâu</strong> của Br₂ (chỉ phản ứng thế khi chiếu sáng tử ngoại hoặc đun nóng).';
+            });
+
+            btnBrLabModeA.addEventListener('click', () => {
+                currentBrLabMode = 'phase';
+                btnBrLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-500 text-white shadow-br-crimson transition-all cursor-pointer';
+                btnBrLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+                brPhaseAlkenePanel.classList.remove('hidden');
+                brSanitizerPanel.classList.add('hidden');
+                br35LabNoteCard.innerHTML = '<strong class="text-orange-300">Phản ứng cộng ái điện tử (AE):</strong> Phân tử <span class="font-mono text-amber-300">Br₂</span> bị phân cực khi tiếp cận nối đôi <span class="font-mono text-cyan-300">C=C</span>, tạo ion trung gian bromoni vòng 3 cạnh và gắn 2 nguyên tử Br vào hai cacbon lân cận (<span class="font-mono text-emerald-300">CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br</span>), làm mất màu đỏ nâu ngay lập tức.';
+                br35LabLeftTag.textContent = 'CHẾ ĐỘ A: BÌNH CÂN BẰNG PHA Br₂ & ỐNG NGHIỆM ANKEN / ANKAN';
+                br35LabLeftTag.className = 'text-orange-300';
+                br35LabRightTag.textContent = 't_nc = -7,2 °C • t_sôi = 58,8 °C';
+            });
+
+            btnBrLabModeB.addEventListener('click', () => {
+                currentBrLabMode = 'sanitizer';
+                btnBrLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 shadow-br-cyan transition-all cursor-pointer';
+                btnBrLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-orange-300 hover:text-white transition-all cursor-pointer';
+                brSanitizerPanel.classList.remove('hidden');
+                brPhaseAlkenePanel.classList.add('hidden');
+                br35LabNoteCard.innerHTML = '<strong class="text-cyan-300">Ưu thế của Brom trong xử lý nước ấm:</strong> Ở <span class="font-mono text-amber-300">pH 7,8</span>, axit hipoclorơ (<span class="font-mono text-slate-200">HOCl</span>) đã phân ly hơn 65% thành ion <span class="font-mono text-slate-400">OCl⁻</span> yếu, trong khi Brom vẫn duy trì trên <span class="font-mono text-emerald-300">86% dạng HOBr</span> hoạt tính cao.';
+                br35LabLeftTag.textContent = 'CHẾ ĐỘ B: PHÂN LY HOBr / OBr⁻ SO VỚI HOCl / OCl⁻ THEO pH';
+                br35LabLeftTag.className = 'text-cyan-300';
+                br35LabRightTag.textContent = 'pK_a(HOBr) = 8,6 • pK_a(HOCl) = 7,5';
+            });
+
+            brTempSlider.addEventListener('input', (e) => {
+                brTempC = parseFloat(e.target.value);
+                updateBr35LabReadouts();
+            });
+
+            brWaterPhSlider.addEventListener('input', (e) => {
+                waterPh = parseFloat(e.target.value);
+                updateBr35LabReadouts();
+            });
+
+            function resizeBr35LabCanvas() {
+                const rect = br35LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                br35LabCanvas.width = rect.width * dpr;
+                br35LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeBr35LabCanvas);
+            resizeBr35LabCanvas();
+
+            let lastLabTs = 0;
+            function renderBr35Lab(timestamp) {
+                if (!lastLabTs) lastLabTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastLabTs) / 1000);
+                lastLabTs = timestamp;
+
+                if (dropAnimTimer > 0) {
+                    dropAnimTimer = Math.max(0, dropAnimTimer - dt * 1.4);
+                }
+                // Ống nghiệm Anken mất màu dần sau khi nhỏ giọt
+                if (alkeneColorAlpha > 0) {
+                    alkeneColorAlpha = Math.max(0, alkeneColorAlpha - dt * 0.42);
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = br35LabCanvas.width / dpr;
+                const height = br35LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderBr35Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                const padX = 24;
+                const topY = 24;
+                const boxW = Math.max(160, width - padX * 2);
+                const boxH = Math.max(160, height - 105);
+
+                if (currentBrLabMode === 'phase') {
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(234, 88, 12, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Bên trái: Bình thủy tinh chứa Brom (-20 -> 80 °C)
+                    const flaskX = padX + 26;
+                    const flaskW = boxW * 0.42;
+                    const flaskY = topY + 34;
+                    const flaskH = boxH - 54;
+
+                    // Hơi Br2 bốc khói bên trong bình
+                    const vaporDensity = Math.min(0.78, Math.max(0.08, (brTempC + 25) / 110));
+                    const vapGrad = lCtx.createLinearGradient(0, flaskY + flaskH, 0, flaskY);
+                    vapGrad.addColorStop(0, `rgba(185, 28, 28, ${vaporDensity})`);
+                    vapGrad.addColorStop(1, `rgba(234, 88, 12, ${vaporDensity * 0.35})`);
+                    lCtx.fillStyle = vapGrad;
+                    lCtx.beginPath();
+                    lCtx.roundRect(flaskX, flaskY, flaskW, flaskH, 12);
+                    lCtx.fill();
+
+                    // Mức chất lỏng hoặc rắn Br2 ở đáy bình
+                    const liquidFrac = brTempC >= 58.8
+                        ? 0.04
+                        : Math.max(0.14, 0.46 - ((brTempC + 20) / 80) * 0.28);
+                    const liqH = flaskH * liquidFrac;
+                    const liqY = flaskY + flaskH - liqH;
+
+                    if (brTempC < -7.2) {
+                        // Tinh thể rắn Br2
+                        lCtx.fillStyle = '#7f1d1d';
+                        lCtx.fillRect(flaskX + 4, liqY, flaskW - 8, liqH - 2);
+                        lCtx.strokeStyle = '#fca5a5';
+                        lCtx.lineWidth = 1.2;
+                        for (let c = 0; c < 6; c++) {
+                            const cx = flaskX + 14 + c * ((flaskW - 28) / 5);
+                            lCtx.strokeRect(cx - 5, liqY + 8, 10, liqH - 14);
+                        }
+                    } else {
+                        // Chất lỏng đỏ nâu sẫm gợn sóng
+                        lCtx.fillStyle = '#991b1b';
+                        lCtx.beginPath();
+                        lCtx.moveTo(flaskX + 2, flaskY + flaskH - 2);
+                        lCtx.lineTo(flaskX + 2, liqY);
+                        for (let wx = 0; wx <= flaskW - 4; wx += 4) {
+                            const wave = Math.sin(wx * 0.08 + timestamp * 0.005) * (brTempC >= 58.8 ? 4.5 : 1.8);
+                            lCtx.lineTo(flaskX + 2 + wx, liqY + wave);
+                        }
+                        lCtx.lineTo(flaskX + flaskW - 2, flaskY + flaskH - 2);
+                        lCtx.closePath();
+                        lCtx.fill();
+                    }
+
+                    // Các phân tử hơi Br2 bay lơ lửng
+                    const molCount = Math.round(6 + vaporDensity * 16);
+                    for (let m = 0; m < molCount; m++) {
+                        const mx = flaskX + 16 + ((m * 47 + Math.sin(timestamp * 0.002 + m) * 18 + flaskW) % (flaskW - 32));
+                        const my = flaskY + 18 + ((m * 39 + timestamp * (0.015 + vaporDensity * 0.04)) % Math.max(24, flaskH - liqH - 24));
+                        lCtx.fillStyle = 'rgba(251, 146, 60, 0.85)';
+                        lCtx.beginPath();
+                        lCtx.arc(mx - 3, my, 3.2, 0, Math.PI * 2);
+                        lCtx.arc(mx + 3, my, 3.2, 0, Math.PI * 2);
+                        lCtx.fill();
+                    }
+
+                    lCtx.strokeStyle = '#94a3b8';
+                    lCtx.lineWidth = 2;
+                    lCtx.beginPath();
+                    lCtx.roundRect(flaskX, flaskY, flaskW, flaskH, 12);
+                    lCtx.stroke();
+
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'center';
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(`BÌNH KÍN Br₂ (${brTempC} °C)`, flaskX + flaskW * 0.5, topY + 22);
+
+                    // Bên phải: 2 Ống nghiệm Anken vs Ankan
+                    const rightAreaX = padX + boxW * 0.52;
+                    const rightAreaW = boxW * 0.43;
+                    const tubeW = Math.min(54, rightAreaW * 0.34);
+                    const tubeH = flaskH - 26;
+                    const tubeY = flaskY + 24;
+
+                    const tubes = [
+                        {
+                            x: rightAreaX + rightAreaW * 0.26 - tubeW * 0.5,
+                            label: 'ANKEN',
+                            sub: 'C₂H₄',
+                            alpha: alkeneColorAlpha,
+                            key: 'alkene'
+                        },
+                        {
+                            x: rightAreaX + rightAreaW * 0.74 - tubeW * 0.5,
+                            label: 'ANKAN',
+                            sub: 'C₂H₆',
+                            alpha: alkaneColorAlpha,
+                            key: 'alkane'
+                        }
+                    ];
+
+                    tubes.forEach(tb => {
+                        // Dung dịch hữu cơ trong ống nghiệm
+                        const solTop = tubeY + tubeH * 0.34;
+                        const solH = tubeH * 0.66;
+                        lCtx.fillStyle = 'rgba(56, 189, 248, 0.14)';
+                        lCtx.beginPath();
+                        lCtx.roundRect(tb.x + 2, solTop, tubeW - 4, solH - 2, [0, 0, 14, 14]);
+                        lCtx.fill();
+
+                        // Lớp màu cam nâu của Br2
+                        if (tb.alpha > 0.01) {
+                            lCtx.fillStyle = `rgba(234, 88, 12, ${tb.alpha})`;
+                            lCtx.beginPath();
+                            lCtx.roundRect(tb.x + 2, solTop, tubeW - 4, solH - 2, [0, 0, 14, 14]);
+                            lCtx.fill();
+                        }
+
+                        // Giọt nước Brom rơi từ pipet phía trên
+                        if (dropAnimTimer > 0 && dropTargetTube === tb.key) {
+                            const dropY = tubeY - 12 + (1 - dropAnimTimer) * (solTop - tubeY + 16);
+                            lCtx.beginPath();
+                            lCtx.arc(tb.x + tubeW * 0.5, dropY, 4.5, 0, Math.PI * 2);
+                            lCtx.fillStyle = '#ea580c';
+                            lCtx.fill();
+                        }
+
+                        // Viền ống nghiệm
+                        lCtx.strokeStyle = '#cbd5e1';
+                        lCtx.lineWidth = 1.8;
+                        lCtx.beginPath();
+                        lCtx.roundRect(tb.x, tubeY, tubeW, tubeH, [2, 2, 16, 16]);
+                        lCtx.stroke();
+
+                        lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                        lCtx.textAlign = 'center';
+                        lCtx.fillStyle = tb.key === 'alkene' ? '#6ee7b7' : '#fed7aa';
+                        lCtx.fillText(tb.label, tb.x + tubeW * 0.5, tubeY - 14);
+                        lCtx.fillStyle = '#94a3b8';
+                        lCtx.fillText(tb.sub, tb.x + tubeW * 0.5, tubeY - 3);
+                    });
+
+                    lCtx.textAlign = 'left';
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#fde68a';
+                    const pKpa = computeVaporPressureKpa(brTempC);
+                    lCtx.fillText(
+                        `NHIỆT ĐỘ: ${brTempC} °C • ÁP SUẤT HƠI Br₂: ${pKpa.toFixed(1).replace('.', ',')} kPa`,
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        'THUỐC THỬ NƯỚC BROM: MẤT MÀU VỚI ANKEN (C=C) • KHÔNG MẤT MÀU VỚI ANKAN',
+                        padX,
+                        topY + boxH + 38
+                    );
+                } else {
+                    // Chế độ B: Biểu đồ phân ly HOBr / OBr- so với HOCl / OCl- theo pH (6.0 -> 9.0)
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(6, 182, 212, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    const cPadL = padX + 46;
+                    const cPadR = padX + boxW - 22;
+                    const cPadT = topY + 28;
+                    const cPadB = topY + boxH - 34;
+                    const cW = cPadR - cPadL;
+                    const cH = cPadB - cPadT;
+
+                    // Lưới trục Y (0% -> 100%)
+                    lCtx.font = '9px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'right';
+                    [100, 75, 50, 25, 0].forEach(pct => {
+                        const y = cPadT + (1 - pct / 100) * cH;
+                        lCtx.fillStyle = '#94a3b8';
+                        lCtx.fillText(`${pct}%`, cPadL - 6, y + 3);
+                        lCtx.beginPath();
+                        sCtx && 0;
+                        lCtx.moveTo(cPadL, y);
+                        lCtx.lineTo(cPadR, y);
+                        lCtx.strokeStyle = 'rgba(71, 85, 105, 0.24)';
+                        lCtx.lineWidth = 1;
+                        lCtx.stroke();
+                    });
+
+                    // Trục X: pH 6.0 -> 9.0
+                    lCtx.textAlign = 'center';
+                    [6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0].forEach(ph => {
+                        const x = cPadL + ((ph - 6.0) / 3.0) * cW;
+                        lCtx.fillStyle = '#94a3b8';
+                        lCtx.fillText(`pH ${ph.toFixed(1).replace('.', ',')}`, x, cPadB + 16);
+                    });
+
+                    // Đường cong HOCl (pKa = 7.5) nét đứt màu hổ phách
+                    lCtx.save();
+                    lCtx.setLineDash([5, 4]);
+                    lCtx.beginPath();
+                    for (let px = 0; px <= cW; px++) {
+                        const ph = 6.0 + (px / cW) * 3.0;
+                        const hocl = 100 / (1 + Math.pow(10, ph - 7.5));
+                        const y = cPadT + (1 - hocl / 100) * cH;
+                        if (px === 0) lCtx.moveTo(cPadL + px, y);
+                        else lCtx.lineTo(cPadL + px, y);
+                    }
+                    lCtx.strokeStyle = '#f59e0b';
+                    lCtx.lineWidth = 2.2;
+                    lCtx.stroke();
+                    lCtx.restore();
+
+                    // Đường cong HOBr (pKa = 8.6) nét liền màu xanh ngọc cyan
+                    lCtx.beginPath();
+                    for (let px = 0; px <= cW; px++) {
+                        const ph = 6.0 + (px / cW) * 3.0;
+                        const hobr = 100 / (1 + Math.pow(10, ph - 8.6));
+                        const y = cPadT + (1 - hobr / 100) * cH;
+                        if (px === 0) lCtx.moveTo(cPadL + px, y);
+                        else lCtx.lineTo(cPadL + px, y);
+                    }
+                    lCtx.strokeStyle = '#06b6d4';
+                    lCtx.lineWidth = 3;
+                    lCtx.stroke();
+
+                    // Đường thẳng đứng tại pH đang chọn
+                    const curX = cPadL + ((waterPh - 6.0) / 3.0) * cW;
+                    const hobrCur = 100 / (1 + Math.pow(10, waterPh - 8.6));
+                    const hoclCur = 100 / (1 + Math.pow(10, waterPh - 7.5));
+                    const yBr = cPadT + (1 - hobrCur / 100) * cH;
+                    const yCl = cPadT + (1 - hoclCur / 100) * cH;
+
+                    lCtx.strokeStyle = 'rgba(248, 250, 252, 0.55)';
+                    lCtx.setLineDash([3, 3]);
+                    lCtx.beginPath();
+                    lCtx.moveTo(curX, cPadT);
+                    lCtx.lineTo(curX, cPadB);
+                    lCtx.stroke();
+                    lCtx.setLineDash([]);
+
+                    lCtx.fillStyle = '#06b6d4';
+                    lCtx.beginPath();
+                    lCtx.arc(curX, yBr, 5.5, 0, Math.PI * 2);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = '#f59e0b';
+                    lCtx.beginPath();
+                    lCtx.arc(curX, yCl, 5, 0, Math.PI * 2);
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(`● HOBr diệt khuẩn (${hobrCur.toFixed(1).replace('.', ',')}% tại pH ${waterPh.toFixed(1).replace('.', ',')})`, cPadL + 8, cPadT + 14);
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(`● HOCl so sánh (${hoclCur.toFixed(1).replace('.', ',')}% tại pH ${waterPh.toFixed(1).replace('.', ',')})`, cPadL + 8, cPadT + 29);
+
+                    lCtx.textAlign = 'left';
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        `TẠI pH ${waterPh.toFixed(1).replace('.', ',')}: HOBr HOẠT TÍNH = ${hobrCur.toFixed(1).replace('.', ',')}% • OBr⁻ = ${(100 - hobrCur).toFixed(1).replace('.', ',')}%`,
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(
+                        'BROM DUY TRÌ HIỆU LỰC KHỬ TRÙNG MẠNH HƠN CLO TRONG NƯỚC ẤM KIỀM NHẸ (pH 7,5 – 8,2)',
+                        padX,
+                        topY + boxH + 38
+                    );
+                }
+
+                requestAnimationFrame(renderBr35Lab);
+            }
+
+            updateBr35LabReadouts();
+            requestAnimationFrame(renderBr35Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ BROM (Br - 35) (#quiz)
+            // =========================================================================
+            const br35QuizQuestions = [
+                {
+                    question: '1. Đặc điểm trạng thái vật lý và nguồn gốc tên gọi nào sau đây đúng với nguyên tố Brom (Br - 35)?',
+                    options: [
+                        'Là nguyên tố phi kim duy nhất ở thể lỏng ở điều kiện thường (màu đỏ nâu bốc khói); tên gọi từ tiếng Hy Lạp "brōmos" nghĩa là mùi hôi/hắc',
+                        'Là chất khí màu vàng lục nhạt nhẹ hơn không khí; tên gọi bắt nguồn từ màu xanh của nước biển',
+                        'Là chất rắn kim loại ánh bạc nóng chảy ở 302 °C; đặt tên theo tên nhà hóa học Antoine Balard'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Brom (t_nc = -7,2 °C, t_sôi = 58,8 °C) và Thủy ngân (Hg) là hai nguyên tố duy nhất ở trạng thái lỏng tại 25 °C. Balard (1826) và Löwig (1825) đã phân lập chất lỏng đỏ nâu có mùi hắc nồng nên đặt tên theo "brōmos".'
+                },
+                {
+                    question: '2. Trên phổ khối lượng (MS), hợp chất hữu cơ chứa 1 nguyên tử Brom (ví dụ C₂H₅Br) tạo ra dấu hiệu đặc trưng nào?',
+                    options: [
+                        'Cặp pic phân tử M và M+2 có chiều cao xấp xỉ 1 : 1 do hai đồng vị bền ⁷⁹Br (50,69%) và ⁸¹Br (49,31%)',
+                        'Chỉ có một pic duy nhất vì Brom chỉ tồn tại dưới một đồng vị bền duy nhất trong tự nhiên',
+                        'Cặp pic M và M+2 có tỷ lệ chính xác 3 : 1 giống hệt nguyên tố Clo'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Hai đồng vị bền của Brom là ⁷⁹Br (50,69%) và ⁸¹Br (49,31%) hơn kém nhau 2 đơn vị khối lượng và có tỷ lệ gần như 1:1, tạo nên cặp pic M và M+2 cao bằng nhau đặc trưng trên phổ khối.'
+                },
+                {
+                    question: '3. Hiện tượng nào xảy ra khi sục khí etilen (anKen, C₂H₄) vào dung dịch nước Brom màu cam nâu ở điều kiện thường?',
+                    options: [
+                        'Dung dịch nước Brom mất màu cam nâu tức thì do phản ứng cộng tạo 1,2-đibrometan (BrCH₂–CH₂Br) không màu',
+                        'Xuất hiện kết tủa màu vàng tươi và giải phóng khí hidro mạnh',
+                        'Màu cam nâu đậm lên và không có phản ứng hóa học nào xảy ra'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Phản ứng cộng ái điện tử vào liên kết đôi C=C làm đứt liên kết Br–Br, phá vỡ dải hấp thụ 416 nm nên dung dịch nước Brom mất màu ngay lập tức.'
+                }
+            ];
+
+            const br35QuizContainer = document.getElementById('br35QuizContainer');
+            const br35QuizScore = document.getElementById('br35QuizScore');
+            const resetBr35QuizBtn = document.getElementById('resetBr35QuizBtn');
+            let br35UserAnswers = [null, null, null];
+
+            function renderBr35Quiz() {
+                br35QuizContainer.innerHTML = '';
+                let score = 0;
+                br35UserAnswers.forEach((ans, idx) => {
+                    if (ans === br35QuizQuestions[idx].correct) score++;
+                });
+                br35QuizScore.textContent = `${score} / 3`;
+
+                br35QuizQuestions.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = br35UserAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-orange-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            br35UserAnswers[qIdx] = oIdx;
+                            renderBr35Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (br35UserAnswers[qIdx] !== null) {
+                        const ok = br35UserAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để kiểm tra kết quả và xem giải thích.';
+                    }
+                    card.appendChild(fb);
+
+                    br35QuizContainer.appendChild(card);
+                });
+            }
+
+            resetBr35QuizBtn.addEventListener('click', () => {
+                br35UserAnswers = [null, null, null];
+                renderBr35Quiz();
+            });
+
+            renderBr35Quiz();
+        });
+    </script>
+</body>
+</html>
